@@ -175,9 +175,9 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 <g class="l"><use href="#body" clip-path="url(#hl)"/></g><g class="r"><use href="#body" clip-path="url(#hr)"/></g>
 <g id="cr"><path class="c1" d="M158 14L144 40L162 62M144 40L122 48"/><path class="c2" d="M162 62L140 90L156 116L149 134M140 90L112 84M156 116L182 108"/></g></svg></button><h2 id="ckt" style="font-size:26px">톡, 톡, 톡! 세 번 두드리세요</h2><div class="pips" aria-hidden="true"><i></i><i></i><i></i></div></div>
 <div id="luck" tabindex="-1" hidden><div id="slip"><h3 id="fk"></h3><p id="ft" class="jua"></p><p id="fi"></p></div>
-<p class="s" style="text-align:center">재미로 보는 새해 덕담이에요. <span id="dex"></span></p>
+<p class="s" style="text-align:center"><span id="dex"></span></p>
 <div class="row"><button type="button" id="give1">나도 덕담 달기</button><button type="button" class="sub" id="again">하나 더 뽑기</button><button type="button" class="sub" id="copy">덕담 복사</button><button type="button" class="sub" id="mk" hidden>소원 카드 만들기</button><button type="button" class="sub fresh">내 소원 달기</button></div></div>
-<div id="card" class="big" tabindex="-1" hidden><img id="ci" alt=""><p class="s">버튼이 안 되면 그림을 길게 누르거나 우클릭해서 저장하세요.</p><div class="row mid"><button type="button" id="cs">이미지 저장</button><button type="button" class="sub" id="cl">주소 복사</button><button type="button" class="sub" id="cb">돌아가기</button></div></div>
+<div id="card" class="big" tabindex="-1" hidden><img id="ci" alt=""><p class="s">그림을 길게 눌러도 저장할 수 있어요.</p><div class="row mid"><button type="button" id="cs">이미지 저장</button><button type="button" class="sub" id="cl">주소 복사</button><button type="button" class="sub" id="cb">돌아가기</button></div></div>
 <div id="note" class="big" tabindex="-1" hidden><svg class="ch" viewBox="-40 -40 80 80" id="ni" aria-hidden="true"></svg><span class="tag" id="nc"></span><p id="nt" class="jua q"></p><p class="s" id="nw"></p><div id="got" aria-label="받은 덕담"></div>
 <div id="give"><b>이 소원에 덕담을 달아주세요</b><div id="pre"></div><form id="own" novalidate><input type="text" id="msg" maxlength="30" autocomplete="off" aria-label="덕담 직접 쓰기" placeholder="직접 쓰기 (30자)"><button>달기</button></form><p id="merr" role="alert" hidden style="color:light-dark(#b3121f,#ffb0ae)"></p></div>
 <p id="lt" class="s"></p><div class="row mid" id="done"><button type="button" id="mk2">소원 카드 만들기</button><button type="button" id="gift">풀리양의 선물 쿠키 열기</button><button type="button" id="more">다른 소원에도 달기</button><button type="button" class="sub fresh">내 소원 달기</button></div></div>
@@ -191,7 +191,7 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 #list{display:grid;gap:12px;outline:0}#list h2{font-size:28px}#ll{max-height:322px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;gap:7px}#ll li{padding:0;background:none}#ll button{display:flex;gap:10px;align-items:center;width:100%;font:500 16px/1.4 "Pretendard Variable",sans-serif;text-align:start;background:var(--field);color:var(--ink);padding:5px 14px 5px 6px;border-radius:12px}#ll .ch{width:40px;height:40px;flex:none}#ll b{margin-inline-start:auto;flex:none;font-size:14px;font-weight:500;color:var(--soft)}
 #stage .in.away{position:absolute;inset:0 0 auto;visibility:hidden;pointer-events:none}#stage .in{transition:transform .6s ease-in}#stage .in.up{transform:scale(.5) translateY(30%)}#stage .in.down{animation:down .7s ease-out}@keyframes down{from{transform:scale(1.3)}}
 #wood{position:relative;outline:0;--lg:light-dark(#b7e19a,#3b7166);--ld:light-dark(#a3d585,#336358);--pt:light-dark(#f8e7c0,#8d88ad);--pe:light-dark(#e4cb95,#6b668f);--pd:light-dark(#a4def4,#4c69ad)}
-.fh{padding-block:clamp(22px,4vw,40px) 10px;display:grid;gap:8px;justify-items:center;text-align:center;position:relative;z-index:2}.fh h2{font-size:clamp(34px,4.6vw,52px)}.fh p{padding-inline:16px;font-size:18px;font-weight:500}.fh p b{font:700 21px var(--fr);color:light-dark(#b23a45,#ffc3c6)}.fh .sub{background:var(--card);box-shadow:none}
+.fh{padding-block:clamp(22px,4vw,40px) 10px;display:grid;gap:8px;justify-items:center;text-align:center;position:relative;z-index:2}.fh h2{font-size:clamp(34px,4.6vw,52px)}.fh p{padding-inline:16px;font-size:18px;font-weight:500}.fh .sub{background:var(--card);box-shadow:none}
 #land{position:relative;animation:rise .8s ease-out}@keyframes rise{from{transform:scale(1.5)}}#land.dive{transform:scale(3.2);transition:transform .6s ease-in}#map{display:block;width:100%;--w:#fffdf8;--wd:#f3dfd6}#map text{font-family:var(--fr);font-weight:600}
 .wt{cursor:pointer;outline:0}.tb{transition:transform .25s cubic-bezier(.3,1.7,.5,1)}.wt:hover .tb,.wt:focus-visible .tb{transform:scale(1.09)}.wt:focus-visible .ht{stroke:#416bdb;stroke-width:3}.wt.hey .tb{animation:hey .6s 3}@keyframes hey{40%{transform:translateY(-16px) scale(1.06)}}.ps{animation:bob 1.6s ease-in-out infinite;transform-origin:180px 340px}.wt .lb{fill:var(--card)}.wt .lt{fill:var(--ink)}
 .cd{position:absolute;pointer-events:none;fill:#fff;opacity:.93;animation:cd 17s ease-in-out infinite alternate}@keyframes cd{to{transform:translateX(70px)}}
@@ -210,7 +210,7 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 #ci{display:block;width:min(100%,300px);border-radius:16px;box-shadow:0 6px 22px #6b4a3c40}#net{background:#fff3c9;color:#40232a;border-radius:12px;padding:10px 16px;margin-bottom:14px}#notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
 .n{background:var(--card);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;border-top:8px solid var(--c)}.meta,small,#cats label,::placeholder{letter-spacing:-.01em}.n .last,#got span{font:500 15px/1.5 var(--fr);letter-spacing:-.01em}.n .last{color:var(--mid);flex:none;background:var(--field);border-radius:12px 12px 12px 4px;padding:6px 12px;justify-self:start;align-self:start}.n p.jua{font-size:19px;line-height:1.45;flex:1}.n .meta{align-items:center;margin:0;font-size:14px;color:var(--soft)}.n .meta b{font-weight:500;color:var(--mid)}.n .ch{width:44px;height:44px}
 .n button{font:500 15px "Pretendard Variable",sans-serif;min-height:44px;padding:4px 14px;background:var(--field);color:var(--mid)}.n button[aria-pressed=true],#nk[aria-pressed=true]{background:var(--ink);color:var(--wall)}
-footer{background:#b23a45;color:#fff;padding-block:28px}footer .in{display:grid;gap:6px}footer a{color:#fff}#still{justify-self:start;margin-top:8px;min-height:44px;font-size:16px;background:#fff;color:#8c2531}
+footer{border-top:1px solid var(--line);padding-block:22px 26px;font-size:14px;line-height:1.7;color:var(--soft)}footer .in{display:flex;flex-wrap:wrap;gap:2px 28px;justify-content:space-between}footer a{color:inherit;text-underline-offset:3px}footer span::before{content:'·';margin-inline:7px}
 </style>
 <section id="wall"><div class="in">
 <div class="hd"><h2>나무에 달린 새해 소원</h2><div id="srt" class="row" role="group" aria-label="정렬"><button type="button" class="f" data-s="new" aria-pressed="true">최신순</button><button type="button" class="f" data-s="like" aria-pressed="false">덕담 많은 순</button></div></div>
@@ -218,15 +218,14 @@ footer{background:#b23a45;color:#fff;padding-block:28px}footer .in{display:grid;
 <div id="flt" class="row" role="group" aria-label="분야별로 보기"></div>
 <div id="notes"></div>
 <div class="row mid" style="margin-top:18px"><button type="button" class="sub" id="mw"></button></div>
-<div class="row" style="margin-top:20px"><button type="button" class="sub" id="demo">꽃과 풀리양이 밝아지는 모습 미리보기</button><p class="s"><span id="how"></span></p></div>
 </div></section>
 </main>
-<footer><div class="in"><p>청년공공AX서포터즈 미션 참가 작품이에요. 정부나 공공기관의 공식 누리집이 아니에요.</p><p>여기 남긴 글은 실제 민원으로 접수되지 않아요. 민원은 <a href="https://www.epeople.go.kr">국민신문고</a>에서 신청하세요.</p><p>다행이·부리부리 캐릭터 ⓒ 행정안전부</p><button type="button" id="still" aria-pressed="false">움직임 멈추기</button></div></footer>
+<footer><div class="in"><p>이곳의 소원은 민원으로 접수되지 않아요. 민원은 <a href="https://www.epeople.go.kr">국민신문고</a>를 이용해 주세요.</p><p>청년공공AX서포터즈 참가 작품<span>다행이·부리부리 ⓒ 행정안전부</span></p></div></footer>
 
 <script src="config.js"></script>
 <script>
 /* ───────── ① 저장소 ─────────
-   config.js에 Supabase 주소와 공개 키를 넣으면 모두의 소원이 한곳에 모이고, 비워두면 이 브라우저에만 저장하는 체험판으로 돕니다.
+   config.js에 Supabase 주소와 공개 키를 넣으면 모두의 소원이 한곳에 모이고, 비워두면 이 브라우저에만 저장합니다.
    소원: {id, tree(몇 호 나무, 0부터), spot(자리 0~19), c(분야), o(장식), t(글), w(별명), at(작성 시각), gone(지운 글), msgs(받은 덕담)}
    글자 수, 개인정보, 욕설 검사와 지우기 권한은 setup.sql의 함수가 서버에서 다시 확인합니다. */
 // 나무 이름: 순서대로 붙고, 다 쓰면 번호로만 부릅니다
@@ -234,43 +233,43 @@ const NAMES='사랑 공감 희망 나눔 행복 배려 감사 응원 믿음 용�
 const FULL=10,LS='puliyang-tree-v1',mem={};
 const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return mem[k]??d}},write=(k,v)=>{mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const CFG=window.PULI_CONFIG||{},LIVE=!!(CFG.url&&CFG.key);
-// 예시 소원. 체험판은 2그루 반, 실제 운영에서는 다 핀 2그루만 보여줍니다 (config.js의 examples:false로 끌 수 있음)
-const EXAMPLES=[
-['care','pouch','지원금 신청서는 한 번만 내고 끝!','서류탑',['신청하자마자 통과!','꼬인 일이 술술 풀리길!']],
-['fun','star','도서관이 밤 열 시까지 열려 있다면!','책벌레',['저도 자주 갈래요','책 읽기 좋은 한 해 되세요','밤에도 환하게 열리길!']],
-['bus','bell','막차 놓칠까 봐 뛰는 일 없는 새해!','막차러',['기다림 없는 한 해 되세요']],
-['care','kite','내가 받을 혜택, 먼저 알려주는 나라','한발늦음',['받을 복 모두 챙기세요!','따뜻한 손길이 닿을 거예요']],
-['safe','pom','밤길 골목마다 가로등이 환했으면','밤산책',['늘 안전한 귀갓길 되세요']],
-['town','mitt','주민센터도 하루쯤은 야간 개장 어때요?','직장인',['퇴근길에 들를 날이 오길!']],
-['town','bell','새로 온 이웃과 인사하는 날이 있었으면','이삿짐',['먼저 인사할게요. 반가워요!','새집에서 복 많이 받으세요']],
-['fun','kite','동네 축제 소식, 한곳에서 보고 싶어요','나들이',['주말마다 즐거운 일 가득!']],
-['bus','pouch','할머니 걸음에 맞춘 넉넉한 초록불','천천히',['가는 길마다 초록불이길!']],
-['town','pom','골목 가게 소식, 지도에서 한눈에!','단골',['골목마다 손님이 가득하길!']],
-['safe','star','재난 문자는 우리 동네 소식만 쏙쏙','알림이',[]],
-['fun','bell','공원에 앉아 쉴 의자 하나만 더 놓아주세요','산책왕',['거기서 같이 쉬어요','이웃끼리 더 가까워지길!']],
-['care','mitt','급할 때 아이 맡길 곳, 바로 찾고 싶어요','꼬마네',[]],
-['fun','pom','체육관 예약, 새벽에 줄 안 서고 싶어요','운동중',['새해엔 한 번에 예약 성공!']],
-['bus','star','환승할 때 짐 들고 계단 안 오르게!','캐리어',['늘 편안한 길 되세요','빈자리가 기다리길!']],
-['safe','kite','비 오면 잠기는 길, 미리 알려주세요','장화신은양',['별일 없이 평안한 한 해!']],
-['safe','pouch','아이 등굣길에 횡단보도 하나만 더!','학부모',['환한 길만 걸으시길!']],
-['care','bell','병원 갈 때 함께 가줄 사람이 있었으면','혼자살이',['따뜻한 손길이 닿을 거예요','함께 돌보면 든든해요']],
-['town','pom','분리수거 방법, 그림으로 보여주세요','헷갈려',['우리 동네도 그랬으면!']],
-['bus','mitt','공영 주차장 빈자리, 미리 보고 싶어요','뱅글뱅글',['어딜 가든 빈자리 하나!']],
-['town','star','동네 소식지, 문자로도 받아보고 싶어요','소식통',['웃음 가득한 동네 되길!','저도 받아볼래요']],
-['bus','bell','새벽 첫차가 조금만 더 빨랐으면','첫차',['기다림 없는 한 해 되세요']],
-['care','pouch','출산부터 돌봄까지 한 번에 안내받기','예비부모',['마음까지 포근한 한 해!','받을 복 모두 챙기세요!']],
-['fun','kite','공연 할인 소식, 먼저 알려주세요','집순이',['주말마다 즐거운 일 가득!']],
-['safe','mitt','가스 점검 오는 시간, 미리 알려주세요','집지킴이',['별일 없이 평안한 한 해!','온 가족 모두 건강하세요']],
-['care','star','복지 상담, 한 창구에서 끝내고 싶어요','한방에',[]],
-['bus','pom','비 오는 날 정류장마다 지붕이 있었으면','우산없음',['늘 편안한 길 되세요']]
-].map((a,i)=>({id:'s'+i,tree:Math.floor(i/10),spot:[i,(i*7+3)%20,i%10][Math.floor(i/10)],c:a[0],o:a[1],t:a[2],w:a[3],at:i,ex:1,msgs:a[4].map((t,j)=>({id:`s${i}-${j}`,note:'s'+i,t,at:j}))})).filter(n=>CFG.examples!==false&&(!LIVE||n.tree<2));
+// 풀리양이 먼저 걸어둔 소원: [분야, 장식, 글, 덕담]. config.js의 seeds:false로 끌 수 있습니다
+const SEEDS=[
+['care','pouch','지원금 신청서는 한 번만 내고 끝!',['신청하자마자 통과!','꼬인 일이 술술 풀리길!']],
+['fun','star','도서관이 밤 열 시까지 열려 있다면!',['저도 자주 갈래요','책 읽기 좋은 한 해 되세요','밤에도 환하게 열리길!']],
+['bus','bell','막차 놓칠까 봐 뛰는 일 없는 새해!',['기다림 없는 한 해 되세요']],
+['care','kite','내가 받을 혜택, 먼저 알려주는 나라',['받을 복 모두 챙기세요!','따뜻한 손길이 닿을 거예요']],
+['safe','pom','밤길 골목마다 가로등이 환했으면',['늘 안전한 귀갓길 되세요']],
+['town','mitt','주민센터도 하루쯤은 야간 개장 어때요?',['퇴근길에 들를 날이 오길!']],
+['town','bell','새로 온 이웃과 인사하는 날이 있었으면',['먼저 인사할게요. 반가워요!','새집에서 복 많이 받으세요']],
+['fun','kite','동네 축제 소식, 한곳에서 보고 싶어요',['주말마다 즐거운 일 가득!']],
+['bus','pouch','할머니 걸음에 맞춘 넉넉한 초록불',['가는 길마다 초록불이길!']],
+['town','pom','골목 가게 소식, 지도에서 한눈에!',['골목마다 손님이 가득하길!']],
+['safe','star','재난 문자는 우리 동네 소식만 쏙쏙',[]],
+['fun','bell','공원에 앉아 쉴 의자 하나만 더 놓아주세요',['거기서 같이 쉬어요','이웃끼리 더 가까워지길!']],
+['care','mitt','급할 때 아이 맡길 곳, 바로 찾고 싶어요',[]],
+['fun','pom','체육관 예약, 새벽에 줄 안 서고 싶어요',['새해엔 한 번에 예약 성공!']],
+['bus','star','환승할 때 짐 들고 계단 안 오르게!',['늘 편안한 길 되세요','빈자리가 기다리길!']],
+['safe','kite','비 오면 잠기는 길, 미리 알려주세요',['별일 없이 평안한 한 해!']],
+['safe','pouch','아이 등굣길에 횡단보도 하나만 더!',['환한 길만 걸으시길!']],
+['care','bell','병원 갈 때 함께 가줄 사람이 있었으면',['따뜻한 손길이 닿을 거예요','함께 돌보면 든든해요']],
+['town','pom','분리수거 방법, 그림으로 보여주세요',['우리 동네도 그랬으면!']],
+['bus','mitt','공영 주차장 빈자리, 미리 보고 싶어요',['어딜 가든 빈자리 하나!']],
+['town','star','동네 소식지, 문자로도 받아보고 싶어요',['웃음 가득한 동네 되길!','저도 받아볼래요']],
+['bus','bell','새벽 첫차가 조금만 더 빨랐으면',['기다림 없는 한 해 되세요']],
+['care','pouch','출산부터 돌봄까지 한 번에 안내받기',['마음까지 포근한 한 해!','받을 복 모두 챙기세요!']],
+['fun','kite','공연 할인 소식, 먼저 알려주세요',['주말마다 즐거운 일 가득!']],
+['safe','mitt','가스 점검 오는 시간, 미리 알려주세요',['별일 없이 평안한 한 해!','온 가족 모두 건강하세요']],
+['care','star','복지 상담, 한 창구에서 끝내고 싶어요',[]],
+['bus','pom','비 오는 날 정류장마다 지붕이 있었으면',['늘 편안한 길 되세요']]
+].map((a,i)=>({id:'s'+i,tree:Math.floor(i/10),spot:[i,(i*7+3)%20,i%10][Math.floor(i/10)],c:a[0],o:a[1],t:a[2],w:'풀리양',at:i,msgs:a[3].map((t,j)=>({id:`s${i}-${j}`,note:'s'+i,t,at:j}))})).filter(n=>CFG.seeds!==false&&(!LIVE||n.tree<2));
 // 예전 버전에서 이 브라우저에 저장한 글은 지금 나무의 빈자리로 한 번만 옮깁니다
-const raw=()=>{const d=Object.assign({notes:[],msgs:[]},read(LS,{}));if(d.v!==3){const all=[...EXAMPLES];d.notes=d.notes.filter(n=>!n.gone);for(const n of d.notes){let t=Math.max(0,...all.map(x=>x.tree));if(all.filter(x=>x.tree===t).length>=FULL)t++;const u=all.filter(x=>x.tree===t).map(x=>x.spot);n.tree=t;n.spot=Array.from({length:20},(_,i)=>i).find(i=>!u.includes(i));all.push(n)}d.v=3;write(LS,d)}return d};
+const raw=()=>{const d=Object.assign({notes:[],msgs:[]},read(LS,{}));if(d.v!==3){const all=[...SEEDS];d.notes=d.notes.filter(n=>!n.gone);for(const n of d.notes){let t=Math.max(0,...all.map(x=>x.tree));if(all.filter(x=>x.tree===t).length>=FULL)t++;const u=all.filter(x=>x.tree===t).map(x=>x.spot);n.tree=t;n.spot=Array.from({length:20},(_,i)=>i).find(i=>!u.includes(i));all.push(n)}d.v=3;write(LS,d)}return d};
 const local={
- async list(){const d=raw();return[...EXAMPLES,...d.notes].map(n=>({...n,msgs:[...(n.msgs||[]),...d.msgs.filter(m=>m.note===n.id)]}))},
- async add(n){const d=raw();if([...EXAMPLES,...d.notes].some(x=>x.tree===n.tree&&x.spot===n.spot))throw new Error('taken');d.notes.push(n);write(LS,d)},
+ async list(){const d=raw();return[...SEEDS,...d.notes].map(n=>({...n,msgs:[...(n.msgs||[]),...d.msgs.filter(m=>m.note===n.id)]}))},
+ async add(n){const d=raw();if([...SEEDS,...d.notes].some(x=>x.tree===n.tree&&x.spot===n.spot))throw new Error('taken');d.notes.push(n);write(LS,d)},
  async cheer(m){const d=raw();d.msgs.push(m);write(LS,d)},
- async remove(id){const d=raw(),n=d.notes.find(x=>x.id===id);if(!n)return;const full=[...EXAMPLES,...d.notes].filter(x=>x.tree===n.tree).length>=FULL;
+ async remove(id){const d=raw(),n=d.notes.find(x=>x.id===id);if(!n)return;const full=[...SEEDS,...d.notes].filter(x=>x.tree===n.tree).length>=FULL;
   if(full)Object.assign(n,{gone:1,t:'',w:''});else d.notes=d.notes.filter(x=>x!==n);d.msgs=d.msgs.filter(m=>m.note!==id||full);write(LS,d)},
  watch(fn){addEventListener('storage',e=>e.key===LS&&fn())}
 };
@@ -281,7 +280,7 @@ const all=async path=>{const L=[];for(let o=0;;o+=1000){const p=await api(`${pat
 let seen='';const remote={
  async list(){const[w,c]=await Promise.all([all('wishes?select=id,tree,spot,cat,orn,body,nick,gone,created_at'),all('cheers?select=id,wish_id,body,created_at')]),by={};for(const m of c)(by[m.wish_id]??=[]).push({id:m.id,note:m.wish_id,t:m.body,at:Date.parse(m.created_at)});
   seen=w.length+'/'+w.filter(x=>x.gone).length+'/'+c.length+'/'+(w.at(-1)?.id||'')+(c.at(-1)?.id||'');
-  return[...EXAMPLES.map(n=>({...n,msgs:[...n.msgs,...(by[n.id]||[])]})),...w.map(x=>({id:x.id,tree:x.tree,spot:x.spot,c:x.cat,o:x.orn,t:x.body,w:x.nick,gone:x.gone,at:Date.parse(x.created_at),msgs:by[x.id]||[]}))]},
+  return[...SEEDS.map(n=>({...n,msgs:[...n.msgs,...(by[n.id]||[])]})),...w.map(x=>({id:x.id,tree:x.tree,spot:x.spot,c:x.cat,o:x.orn,t:x.body,w:x.nick,gone:x.gone,at:Date.parse(x.created_at),msgs:by[x.id]||[]}))]},
  async add(n){const k=newKey(),id=await api('rpc/add_wish',{p_tree:n.tree,p_spot:n.spot,p_cat:n.c==='fun'?'web':n.c,p_orn:n.o,p_body:n.t,p_nick:n.w,p_key:k});write(KEYS,{...read(KEYS,{}),[id]:k});return id},
  async cheer(m){await api('rpc/add_cheer',{p_wish:m.note,p_body:m.t})},
  async remove(id){if(!await api('rpc/remove_wish',{p_id:id,p_key:read(KEYS,{})[id]||''}))throw new Error('key')},
@@ -321,7 +320,7 @@ star:{n:'별',s:'<path d="M0-30L9-11L30-8L15 7L19 28L0 18L-19 28L-15 7L-30-8L-9-
 mitt:{n:'장갑',s:'<path d="M-17 14V-10C-17-34 17-34 17-10V-4C24-14 36-6 28 4L15 16Z" fill="var(--c)"/><rect x="-21" y="13" width="40" height="16" rx="7" fill="#fff"/><path d="M-7-14l4 4 4-4 4 4M-7-4l4 4 4-4 4 4" fill="none" stroke="#fff" stroke-opacity=".75"/>'}};
 const G='stroke="#6e423e" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"';
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-let calm=matchMedia('(prefers-reduced-motion:reduce)').matches||read('puliyang-still',0)===1;document.documentElement.classList.toggle('still',calm);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;document.documentElement.classList.toggle('still',calm);
 const pick=a=>a[Math.random()*a.length|0],wait=ms=>new Promise(r=>setTimeout(r,ms));
 // 예전 분야 이름으로 저장된 글은 가까운 분야로 보여줍니다
 const OLD={wait:'care',tel:'care',doc:'care',gift:'care',web:'fun',etc:'town'},C=k=>CATS[k]||CATS[OLD[k]]||CATS.town,OR=k=>ORN[k]||ORN.pouch,icon=n=>`<svg class="ch" viewBox="-40 -40 80 80" style="--c:${C(n.c).c}" aria-hidden="true"><g ${G}>${OR(n.o).s}</g></svg>`;
@@ -329,7 +328,7 @@ const OLD={wait:'care',tel:'care',doc:'care',gift:'care',web:'fun',etc:'town'},C
 /* ───────── ③ 화면 ───────── */
 const ME='puliyang-me-v1',me=Object.assign({mine:[],seen:[],sent:{},got:{}},read(ME,{})),keep=()=>write(ME,me);
 const ALL=Object.values(CATS).flatMap(c=>c.f).concat(GOLD),FIRST=Object.keys(CATS)[0];
-let notes=[],no=0,cat=FIRST,orn='pouch',taps=0,view='fm',flt='all',srt='new',fresh='',sel='',luck='',bloomed=false,demo=false,gift=false,gold=false,newTag='',lim=12,sky=false,flying=false,still=false,lv=-1,lvTree=-1;
+let notes=[],no=0,cat=FIRST,orn='pouch',taps=0,view='fm',flt='all',srt='new',fresh='',sel='',luck='',bloomed=false,gift=false,gold=false,newTag='',lim=12,sky=false,flying=false,still=false,lv=-1,lvTree=-1;
 const on=t=>notes.filter(n=>n.tree===t),live=()=>notes.filter(n=>!n.gone),last=()=>Math.max(0,...notes.map(n=>n.tree)),full=t=>on(t).length>=FULL||t<last(),growing=()=>full(last())?last()+1:last();
 // 새 나무가 아직 비어 있으면 막 다 핀 나무를 먼저 보여줍니다
 // 처음 들어오면 활짝 피고 풀리양이 웃는 나무 가운데 가장 최근 나무를 보여줍니다
@@ -379,7 +378,7 @@ function party(l){banner(LV[l][2]);hearts(l===4?18:11);mood('happy');say(LV[l][3
 // 덕담 쪽지는 장식마다 최근 3장까지 매달립니다
 const PAPER=['#ffffff','#ffeab0','#ffdbe4'],strips=n=>{const k=Math.min(3,n.msgs.length),off=n.msgs.length-k;return Array.from({length:k},(_,i)=>{const p=i-(k-1)/2;return`<g transform="translate(${p*17} 62) rotate(${-p*13})"><g class="st ${n.id===newTag&&i===k-1?'new':''}" style="--d:-${(n.spot+i)%5*.6}s"><path d="M-8 0H8V41L0 35L-8 41Z" fill="${PAPER[(off+i)%3]}" stroke="#6e423e" stroke-width="2.4" stroke-linejoin="round"/><path d="M0 28C-7 22-4 17 0 20.500C4 17 7 22 0 28Z" fill="#ea505a"/></g></g>`}).join('')};
 function draw(){const L=on(no),taken=new Set(L.map(n=>n.spot)),left=FULL-L.length,ok=full(no),w=warm(no),l=level(w),nx=LV[l+1];
- if(!demo){grow(ok?FULL:L.length);feel(l)}
+ grow(ok?FULL:L.length);feel(l);
  $('pt').className=ok?'':'sr';$('pt').innerHTML=ok?`<b>${tn(no)}가 활짝 피었어요!</b>`:`<b>${tn(no)}, ${['겨울잠을 자고 있어요','눈이 녹고 있어요','꽃물이 들고 있어요','꽃이 피고 있어요'][L.length?1+Math.min(2,Math.floor((L.length-1)/3)):0]}</b><br>${L.length?`${left}개만 더 달리면 분홍 꽃이 활짝 펴요.`:'첫 소원을 달아 깨워주세요.'}`;
  $('warm').lastElementChild.textContent=`덕담 ${w}`;$('lt').textContent=nx?`덕담 ${nx[0]-w}개만 더 모이면 ${nx[4]}.`:'';
  const done=Array.from({length:last()+1},(_,t)=>t).filter(full);$('toN').toggleAttribute('hidden',no===growing());$('toN').querySelector('text').textContent=`${growing()+1}호 나무로`;$('toN').setAttribute('aria-label',`지금 자라는 ${growing()+1}호 나무로 가기`);$('mh').setAttribute('width',Math.min(4,done.filter(t=>t!==no).length)*88);
@@ -387,13 +386,13 @@ function draw(){const L=on(no),taken=new Set(L.map(n=>n.spot)),left=FULL-L.lengt
  $('ors').innerHTML=L.map(n=>{const[x,y]=SPOTS[n.spot]||SPOTS[0];if(n.gone)return`<g transform="translate(${x} ${y+30}) scale(2.2)"><use href="#flo"/></g>`;return`<g class="or ${n.id===fresh?'new':''} ${n.id===sel?'sel':''}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${C(n.c).n} 소원, ${OR(n.o).n} 장식: ${esc(n.t)}. 덕담 ${n.msgs.length}개" transform="translate(${x} ${y})" style="--c:${C(n.c).c};--d:-${n.spot%7*.5}s"><g><circle class="hit" cy="44" r="40" fill="transparent"/><path d="M0 0V20" stroke="#6e423e" stroke-width="3"/>${strips(n)}<g transform="translate(0 45) scale(.94)"><g class="bd" ${G}>${OR(n.o).s}</g></g></g></g>`}).join('');
  POP.forEach(e=>{if(!L.some(n=>n.id===e.dataset.id&&!n.gone))e.hidden=true});
  $('spots').innerHTML=SPOTS.map(([x,y],i)=>taken.has(i)?'':`<g class="sp" data-i="${i}" tabindex="0" role="button" aria-label="빈 자리 ${i+1}" transform="translate(${x} ${y+30})"><circle r="42" fill="transparent"/><circle class="p" r="24"/><path d="M-9 0H9M0-9V9" stroke="#ea505a" stroke-width="5" stroke-linecap="round"/></g>`).join('');
- const up=lvTree===no&&l>lv&&!demo;lv=l;lvTree=no;if(up)party(l);return up}
+ const up=lvTree===no&&l>lv;lv=l;lvTree=no;if(up)party(l);return up}
 function wall(){$('flt').innerHTML=[['all','전체'],...Object.entries(CATS).map(([k,c])=>[k,c.n])].map(([k,n])=>`<button type="button" class="f" data-f="${k}" aria-pressed="${k===flt}">${n} <i>${live().filter(x=>k==='all'||C(x.c)===CATS[k]).length}</i></button>`).join('');
  const L=live().filter(n=>flt==='all'||C(n.c)===CATS[flt]).sort((a,b)=>srt==='like'?b.msgs.length-a.msgs.length:b.at-a.at);$('mw').hidden=L.length<=lim;$('mw').textContent=`소원 ${L.length-lim}개 더 보기`;
- $('notes').innerHTML=L.slice(0,lim).map(n=>{const m=n.msgs.at(-1);return`<article class="n" style="--c:${C(n.c).c}"><div class="meta">${icon(n)}<b>${C(n.c).n}</b><span style="margin-inline-start:auto">${n.ex?'예시':mine(n.id)?'내 소원':''}</span></div><p class="jua">${esc(n.t)}</p>${m?`<p class="last">${esc(m.t)}</p>`:''}<div class="meta"><span>${esc(n.w)}</span>${mine(n.id)?`<button type="button" data-d="${esc(n.id)}">지우기</button>`:`<button type="button" data-o="${esc(n.id)}">${me.sent[n.id]?'덕담 달았어요':'덕담 달기'} ${n.msgs.length}</button>`}</div></article>`}).join('')||'<p>아직 이 분야의 소원이 없어요. 첫 소원을 달아보세요.</p>'}
+ $('notes').innerHTML=L.slice(0,lim).map(n=>{const m=n.msgs.at(-1);return`<article class="n" style="--c:${C(n.c).c}"><div class="meta">${icon(n)}<b>${C(n.c).n}</b><span style="margin-inline-start:auto">${mine(n.id)?'내 소원':''}</span></div><p class="jua">${esc(n.t)}</p>${m?`<p class="last">${esc(m.t)}</p>`:''}<div class="meta"><span>${esc(n.w)}</span>${mine(n.id)?`<button type="button" data-d="${esc(n.id)}">지우기</button>`:`<button type="button" data-o="${esc(n.id)}">${me.sent[n.id]?'덕담 달았어요':'덕담 달기'} ${n.msgs.length}</button>`}</div></article>`}).join('')||'<p>아직 이 분야의 소원이 없어요. 첫 소원을 달아보세요.</p>'}
 function inbox(){const L=live().filter(n=>mine(n.id)&&n.msgs.length>(me.got[n.id]||0)),k=L.reduce((a,n)=>a+n.msgs.length-(me.got[n.id]||0),0);$('inbox').hidden=!k;$('inbox').textContent=`내 소원에 새 덕담 ${k}개가 왔어요`;$('inbox').dataset.id=L[0]?.id||''}
-async function load(quiet){const old=seen;try{notes=await store.list();$('net').hidden=true}catch(e){$('net').hidden=false;if(!notes.length)notes=EXAMPLES;else if(quiet===true)return}
- if(quiet===true&&LIVE&&old===seen||quiet===true&&(busy||demo||flying))return;const up=draw();wall();inbox();if(sky)woods();return up}
+async function load(quiet){const old=seen;try{notes=await store.list();$('net').hidden=true}catch(e){$('net').hidden=false;if(!notes.length)notes=SEEDS;else if(quiet===true)return}
+ if(quiet===true&&LIVE&&old===seen||quiet===true&&(busy||flying))return;const up=draw();wall();inbox();if(sky)woods();return up}
 
 $('cats').addEventListener('change',e=>{cat=e.target.value;prop(cat);tint();mood();say({town:'우리 동네, 어떻게 바뀌면 좋겠양?',bus:'가는 길이 편해지면 좋겠양!',safe:'모두 안전하면 좋겠양!',care:'함께 챙기면 좋겠양!',fun:'같이 놀 곳이 많으면 좋겠양!'}[cat])});
 $('ornp').addEventListener('change',e=>{orn=e.target.value;mood();say(ORN[orn].n+', 예쁘양!')});
@@ -416,7 +415,7 @@ const key=(el,f)=>el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===
 /* 나무 위에 덕담 글 띄우기 */
 const POP=[...document.querySelectorAll('#scene .pop')];let turn=0,hold=0;
 function pop(e,n,m){const[x,y]=SPOTS[n.spot]||SPOTS[0],W=$('scene').clientWidth,k=W/760;e.hidden=true;e.textContent=m.t;e.dataset.id=n.id;e.dataset.m=m.id;e.hidden=false;const h=e.offsetWidth/2,c=Math.min(W-h,Math.max(h,x*k));e.style.left=c+'px';e.style.top=(y+8)*k+'px';e.style.setProperty('--t',Math.max(14-h,Math.min(h-14,x*k-c))+'px')}
-function breeze(){if(sky||document.hidden||busy||demo||view==='place'||Date.now()<hold||POP.some(e=>e.matches(':hover')))return;const e=POP[small()?0:turn++%2],o=POP.find(p=>p!==e);if(small())o.hidden=true;
+function breeze(){if(sky||document.hidden||busy||view==='place'||Date.now()<hold||POP.some(e=>e.matches(':hover')))return;const e=POP[small()?0:turn++%2],o=POP.find(p=>p!==e);if(small())o.hidden=true;
  const far=n=>o.hidden||!notes.some(x=>x.id===o.dataset.id)||Math.hypot(SPOTS[n.spot][0]-SPOTS[notes.find(x=>x.id===o.dataset.id).spot][0],SPOTS[n.spot][1]-SPOTS[notes.find(x=>x.id===o.dataset.id).spot][1])>240;
  let L=on(no).filter(n=>!n.gone&&n.msgs.length&&SPOTS[n.spot]);if(sel&&view==='note'){const a=L.filter(n=>n.id===sel);if(a.length){L=a;o.hidden=true}}else L=L.filter(far);L=L.flatMap(n=>n.msgs.map(m=>[n,m])).filter(([,m])=>m.id!==e.dataset.m);if(L.length)pop(e,...pick(L));else if(!on(no).some(n=>n.id===e.dataset.id&&!n.gone))e.hidden=true}
 POP.forEach(e=>e.onclick=()=>{if(!busy)open(e.dataset.id)});setInterval(breeze,calm?6000:2600);
@@ -424,7 +423,7 @@ POP.forEach(e=>e.onclick=()=>{if(!busy)open(e.dataset.id)});setInterval(breeze,c
 /* 덕담 주고받기 */
 const kind=k=>CATS[k]?k:OLD[k]||'town';
 function fill(n){$('pre').innerHTML=CHEERS[kind(n.c)].map(t=>`<button type="button">${t}</button>`).join('');const my=mine(n.id),sent=me.sent[n.id];$('ni').style.setProperty('--c',C(n.c).c);$('ni').innerHTML=`<g ${G}>${OR(n.o).s}</g>`;$('nc').style.setProperty('--c',C(n.c).c);$('nc').textContent=C(n.c).n;$('nt').textContent=n.t;
- $('nw').textContent=`${n.w}${n.ex?' (예시)':my?' (나)':''} · 받은 덕담 ${n.msgs.length}개`;$('got').innerHTML=n.msgs.slice(-3).map(m=>`<span>${esc(m.t)}</span>`).join('')||`<p>${my?'곧 덕담이 도착할 거예요.':'첫 덕담을 기다리고 있어요.'}</p>`;$('give').hidden=my||!!sent;$('done').hidden=!$('give').hidden;$('lt').hidden=$('done').hidden||gift||!$('lt').textContent;$('gift').hidden=!gift;$('mk2').hidden=!my;$('more').hidden=gift||!next();$('merr').hidden=true}
+ $('nw').textContent=`${n.w}${my?' (나)':''} · 받은 덕담 ${n.msgs.length}개`;$('got').innerHTML=n.msgs.slice(-3).map(m=>`<span>${esc(m.t)}</span>`).join('')||`<p>${my?'곧 덕담이 도착할 거예요.':'첫 덕담을 기다리고 있어요.'}</p>`;$('give').hidden=my||!!sent;$('done').hidden=!$('give').hidden;$('lt').hidden=$('done').hidden||gift||!$('lt').textContent;$('gift').hidden=!gift;$('mk2').hidden=!my;$('more').hidden=gift||!next();$('merr').hidden=true}
 function open(id){const n=notes.find(x=>x.id===id&&!x.gone);if(!n)return;if(n.tree!==no){no=n.tree;draw()}gift=false;sel=id;document.querySelectorAll('.or').forEach(o=>o.classList.toggle('sel',o.dataset.id===id));if(mine(id)){me.got[id]=n.msgs.length;keep();inbox()}
  fill(n);mood();say(mine(id)?'네 소원이양!':me.sent[id]?'덕담 고맙양!':'덕담 한마디 해주양!');show('note')}
 // 덕담을 적게 받은 소원부터 보여줍니다
@@ -477,10 +476,9 @@ $('mk').onclick=()=>showCard(lastWish());$('mk2').onclick=()=>showCard(notes.fin
 $('cs').onclick=()=>{const a=document.createElement('a');a.href=$('ci').src;a.download='puliyang-wish.png';a.click()};$('cl').onclick=async()=>{try{await navigator.clipboard.writeText(location.href.split('#')[0]);$('cl').textContent='복사했어요'}catch(e){$('cl').textContent='복사하지 못했어요'}};$('cb').onclick=()=>{mood();show('fm')};
 
 /* 꽃이 다 폈을 때 */
-function bloom(){bloomed=false;$('bt').textContent=`${tn(no)}가 활짝 피었어요`;$('bl').innerHTML=on(no).filter(n=>!n.gone).sort((a,b)=>b.msgs.length-a.msgs.length).slice(0,3).map(n=>`<li>${icon(n)}<span>${esc(n.t)}</span><b>덕담 ${n.msgs.length}</b></li>`).join('');$('bn').textContent=demo?'미리보기 끝내기':`${no+2}호 나무 심기`;$('bx').hidden=demo;show('bloom');mood('happy','gold');say('다행이도 축하하러 왔양!');hearts(14);boom(70,['#ffabc2','#ffd9e2','#fff','#fac641']);if(small())go($('scene'),'start')}
-$('bn').onclick=()=>{if(demo)demo=false;else no=growing();draw();mood();say(on(no).length?'뭐가 바뀌면 좋겠양?':'새 나무다! 첫 소원 달아주양');show('fm')};
+function bloom(){bloomed=false;$('bt').textContent=`${tn(no)}가 활짝 피었어요`;$('bl').innerHTML=on(no).filter(n=>!n.gone).sort((a,b)=>b.msgs.length-a.msgs.length).slice(0,3).map(n=>`<li>${icon(n)}<span>${esc(n.t)}</span><b>덕담 ${n.msgs.length}</b></li>`).join('');$('bn').textContent=`${no+2}호 나무 심기`;show('bloom');mood('happy','gold');say('다행이도 축하하러 왔양!');hearts(14);boom(70,['#ffabc2','#ffd9e2','#fff','#fac641']);if(small())go($('scene'),'start')}
+$('bn').onclick=()=>{no=growing();draw();mood();say(on(no).length?'뭐가 바뀌면 좋겠양?':'새 나무다! 첫 소원 달아주양');show('fm')};
 $('bx').onclick=()=>climb(no);
-$('demo').onclick=async()=>{if(demo||flying)return;if(sky){leave(no);await wait(calm?0:1300)}demo=true;show('fm');go($('stage'),'start');let was=-1;for(let i=0;i<=FULL;i++){grow(i);const l=Math.floor(i/FULL*4+.01),c=l!==was;was=l;if(c&&l){feel(l);party(l)}else if(!i){feel(0);mood();say(LV[0][3])}await wait(calm?0:c?1100:320)}await wait(calm?0:900);if(demo)bloom()};
 
 /* ───────── ④ 풀리양의 숲: 지금까지 자란 나무를 하늘에서 보기 ───────── */
 const rnd=k=>{const x=Math.sin(k*127.1+311.7)*43758.5453;return x-Math.floor(x)},HUES=[['#ff9fba','#ffb9cb','#ffd5df'],['#ffab9f','#ffc4b8','#ffddd2'],['#f3a3d2','#f9c0e1','#fddaee'],['#ffb3c6','#ffd0db','#ffe8ee']];
@@ -502,12 +500,12 @@ function woods(){const W=$('land').clientWidth;if(!W)return;const N=Math.max(las
  $('map').innerHTML=`<path d="M0 52C${W*.2} 8 ${W*.36} 10 ${W*.52} 30S${W*.84} 60 ${W} 22V${H+2}H0Z" fill="var(--lg)"/>${g}<path d="${d}" fill="none" stroke="var(--pe)" stroke-width="${30*k}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="var(--pt)" stroke-width="${24*k}" stroke-linecap="round"/>${o}`+
   place.map(([x,y],i)=>i>=N?`<g transform="translate(${x.toFixed(1)} ${(y+4).toFixed(1)}) scale(${k})"><ellipse rx="26" ry="10" fill="light-dark(#d9b98a,#5e5878)" stroke="light-dark(#b9925f,#7d779c)" stroke-width="2" stroke-dasharray="5 4"/><path d="M0 0V-13M0-9q-10 0-10-9 10 0 10 9M0-11q0-9 10-9 0 9-10 9" fill="light-dark(#79bf63,#6fb98f)" stroke="light-dark(#5a9c49,#4f8f74)" stroke-width="2"/>${i===N?`<text y="29" text-anchor="middle" font-size="${13.500/Math.min(1,k)}" fill="var(--ink)">다음 나무 자리</text>`:''}</g>`:'').join('')+
   place.map((p,i)=>[p,i]).filter(([,i])=>i<N).sort((a,b)=>a[0][1]-b[0][1]).map(([[x,y],t])=>{const L=on(t),ok=full(t),m=L.some(n=>mine(n.id)&&!n.gone),nm=many?'':nick(t),tx=(nm?(ok||W>=560?`${t+1}호 `:'')+nm:`${t+1}호`)+(ok?'':` ${L.length}/${FULL}`),f=14/Math.min(1,k),w=tx.length*f*(nm?ok?.8:.74:.62)+18;return`<g class="wt" data-t="${t}" tabindex="0" role="button" aria-label="${tn(t)}, ${ok?'활짝 피었어요':'자라는 중이에요'}. 소원 ${L.length}개, 덕담 ${warm(t)}개${m?', 내 소원이 있어요':''}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${k.toFixed(3)})"><rect class="ht" x="-58" y="-126" width="116" height="164" rx="16" fill="transparent"/><g class="tb">${plant(t,many)}${ok&&!many?'<path d="M3-13C14-15 20-21 30-22S45-25 50-29M37-23q5 3 9 2" fill="none" stroke="var(--wood)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><use href="#dhi" x="-62" y="-38"/><use href="#bbi" x="23" y="-49.500"/>':''}</g><rect class="lb" x="${-w/2}" y="12" width="${w}" height="${f+9}" rx="${(f+9)/2}"/><text class="lt" y="${12+f*1.18}" text-anchor="middle" font-size="${f}">${tx}</text>${t===cur?'<g transform="translate('+(x+92*k>W?-90:28)+' -54) scale(.175)"><g class="ps">'+mini(level(warm(t)))+'</g></g>':''}</g>`}).join('');
- const all=live();$('fs').innerHTML=`<b>${N}</b>그루에 소원 <b>${all.length}</b>개, 덕담 <b>${all.reduce((a,n)=>a+n.msgs.length,0)}</b>개가 달렸어요.${all.some(n=>n.ex)?` <small>(예시 소원 ${all.filter(n=>n.ex).length}개 포함)</small>`:''}`;$('fw').hidden=!all.some(n=>mine(n.id))}
+ const all=live();$('fs').textContent='소원 열 개가 모이면 나무 한 그루가 활짝 피어요.';$('fw').hidden=!all.some(n=>mine(n.id))}
 const CLOUD='<path d="M22 60C-6 58-4 26 24 28C28 2 66-4 78 18C96 2 128 10 126 34C152 34 152 62 128 62Z"/>';
 $('cds').innerHTML=[['-3%','-14px',190],['80%','-6px',230],['20%','-46px',140]].map(([l,t,w],i)=>`<svg class="cd" viewBox="-4 -4 156 72" style="left:${l};top:${t};width:min(${w}px,27vw);animation-delay:-${i*6}s">${CLOUD}</svg>`).join('');
 async function fly(f){if(flying)return;flying=true;if(!calm){$('veil').className='on';await wait(580)}f();if(!calm){await wait(90);$('veil').className='';await wait(560)}flying=false}
 const now=e=>e.scrollIntoView({block:'start',behavior:'instant'}),IN=document.querySelector('#stage .in');
-function climb(hi){if(busy||flying||sky)return;if(!calm)IN.classList.add('up');const seen=typeof hi==='number'?hi:-1;fly(()=>{demo=false;sky=true;IN.classList.remove('up','down');IN.classList.add('away');$('air').hidden=true;$('fp').hidden=true;$('land').className='';$('wood').hidden=false;woods();const t=seen<0?no:seen,e=$('map').querySelector(`[data-t="${t}"]`);now($('stage'));$('wood').focus({preventScroll:true});if(e){if(e.getBoundingClientRect().bottom>innerHeight)e.scrollIntoView({block:'center',behavior:'instant'});if(seen>=0){e.classList.add('hey')}}setTimeout(gust,1200)})}
+function climb(hi){if(busy||flying||sky)return;if(!calm)IN.classList.add('up');const seen=typeof hi==='number'?hi:-1;fly(()=>{sky=true;IN.classList.remove('up','down');IN.classList.add('away');$('air').hidden=true;$('fp').hidden=true;$('land').className='';$('wood').hidden=false;woods();const t=seen<0?no:seen,e=$('map').querySelector(`[data-t="${t}"]`);now($('stage'));$('wood').focus({preventScroll:true});if(e){if(e.getBoundingClientRect().bottom>innerHeight)e.scrollIntoView({block:'center',behavior:'instant'});if(seen>=0){e.classList.add('hey')}}setTimeout(gust,1200)})}
 function leave(t,id){if(flying||!sky)return;const p=place[t]||place[0];$('land').style.transformOrigin=`${p[0]}px ${p[1]-60}px`;if(!calm)$('land').className='dive';fly(()=>{sky=false;$('wood').hidden=true;$('land').className='';$('air').hidden=false;IN.classList.remove('away');if(!calm){IN.classList.add('down');setTimeout(()=>IN.classList.remove('down'),750)}no=t;draw();now($('stage'));if(id)open(id);else{still=true;visit();still=false}})}
 function visit(){mood('happy');if(!full(no)){say(on(no).length?'지금 자라는 나무양!':'첫 소원 달아주양!');show('fm');return}
  const L=on(no).filter(n=>!n.gone).sort((a,b)=>b.msgs.length-a.msgs.length);$('lh').textContent=`${tn(no)}에 달린 소원`;$('lp').textContent=`덕담 ${warm(no)}개를 받은 나무예요. 눌러서 읽고 덕담도 달아보세요.`;$('ll').innerHTML=L.map(n=>`<li><button type="button" data-id="${esc(n.id)}">${icon(n)}<span>${esc(n.t)}</span><b>덕담 ${n.msgs.length}</b></button></li>`).join('');say(`${nick(no)||no+1+'호 나무'}에 왔양!`);show('list')}
@@ -523,9 +521,7 @@ let pokeT=0;function poke(){const e=$('sheep');if(busy)return;const old=e.getAtt
 $('sheep').addEventListener('click',poke);key($('sheep'),poke);
 addEventListener('pointermove',e=>{if(calm)return;const r=$('sheep').getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height*.44,d=Math.hypot(x,y)||1,k=Math.min(d/60,1);$('look').style.transform=`translate(${x/d*6*k}px,${y/d*5*k}px)`},{passive:true});
 $('air').innerHTML=Array.from({length:16},(_,i)=>`<i style="left:${i*6.4-3}%;animation-duration:${9+i*7%8}s;animation-delay:-${i*3.7%14}s;opacity:${.55+i%4*.15}"></i>`).join('');
-$('bar').innerHTML='<svg viewBox="-17 -17 34 34"><circle class="bud" r="6"/><use href="#flo"/></svg>'.repeat(FULL);prop(cat);tint();store.watch(load);notes=EXAMPLES;no=home();draw();(async()=>{try{notes=await store.list()}catch(e){notes=EXAMPLES;$('net').hidden=false}no=home();lvTree=-1;draw();wall();inbox();setTimeout(breeze,900)})();
-$('how').textContent=LIVE?'‘예시’가 붙은 글은 처음 오신 분들을 위해 넣어둔 보기예요.':'‘예시’ 글은 화면을 보여주려고 넣은 가상의 글이에요. 체험판이라 직접 단 소원과 덕담은 이 브라우저에만 저장돼요.';
-const stillUI=()=>{$('still').textContent=calm?'움직임 다시 켜기':'움직임 멈추기';$('still').setAttribute('aria-pressed',calm)};stillUI();$('still').onclick=()=>{calm=!calm;if(palV==='peek'){stopPals();calm?peekUp():peekDown()}write('puliyang-still',calm?1:0);document.documentElement.classList.toggle('still',calm);stillUI()};
+$('bar').innerHTML='<svg viewBox="-17 -17 34 34"><circle class="bud" r="6"/><use href="#flo"/></svg>'.repeat(FULL);prop(cat);tint();store.watch(load);notes=SEEDS;no=home();draw();(async()=>{try{notes=await store.list()}catch(e){notes=SEEDS;$('net').hidden=false}no=home();lvTree=-1;draw();wall();inbox();setTimeout(breeze,900)})();
 }
 </script>
 </body>

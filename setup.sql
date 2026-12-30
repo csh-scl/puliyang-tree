@@ -59,7 +59,7 @@ begin
   if (select count(*) from public.wishes where created_at > now() - interval '1 minute') >= 30 then raise exception 'busy'; end if;
   select max(tree) into v_last from public.wishes;
   if v_last is null then
-    if p_tree not in (0, 2) then raise exception 'full'; end if;          -- 예시 나무 2그루를 두면 3호(2)부터 시작
+    if p_tree not in (0, 2) then raise exception 'full'; end if;          -- 풀리양이 걸어둔 나무 2그루가 있으면 3호(2)부터 시작
   else
     select count(*) into v_count from public.wishes where tree = v_last;
     if p_tree <> (case when v_count >= 10 then v_last + 1 else v_last end) then raise exception 'full'; end if;
