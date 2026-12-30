@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="only light">
 <title>풀리양의 소원나무</title>
 <meta name="description" content="새해엔 이랬으면 하는 행정 불편 한 줄을 나무에 걸고, 서로 덕담을 달아주세요. 소원 열 개가 모이면 꽃이 활짝 펴요.">
 <meta property="og:type" content="website">
@@ -14,8 +15,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{--fr:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color-scheme:light dark;--sky:light-dark(#9fdaf3,#20254f);--sky2:light-dark(#fff3dc,#5d4f8c);--snow:light-dark(#ffffff,#bfc4ea);--grass:light-dark(#abdf8a,#4f9470);--sun:light-dark(#ffdf85,#ffefc0);--wood:light-dark(#8d5a49,#523240);--card:light-dark(#fffcf7,#2d2d56);--ink:light-dark(#50332e,#fff2f1);--mid:light-dark(#5c4147,#e4d9e8);--soft:light-dark(#745654,#cbc1dc);--line:light-dark(#eeddd9,#4d4d7e);--blue:light-dark(#c34054,#fba8a8);--on:light-dark(#ffffff,#3d1018);--field:light-dark(#fff0e9,#3a3a68);--red:#ee5d66;--rim:light-dark(#6e423e,#14173a);--wall:light-dark(#fff0ea,#25264a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--fr:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color-scheme:only light;--sky:#9fdaf3;--sky2:#fff3dc;--snow:#ffffff;--grass:#abdf8a;--sun:#ffdf85;--wood:#8d5a49;--card:#fffcf7;--ink:#50332e;--mid:#5c4147;--soft:#745654;--line:#eeddd9;--blue:#c34054;--on:#ffffff;--field:#fff0e9;--red:#ee5d66;--rim:#6e423e;--wall:#fff0ea}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--wall);color:var(--ink);font:400 16px/1.6 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
 h1,h2,h3,.jua,button{font-family:var(--fr);letter-spacing:-.02em}h1,h2{font-weight:700;letter-spacing:-.03em}h3,button{font-weight:600}.jua{font-weight:500}
@@ -36,7 +36,7 @@ button:active{transform:translateY(2px)}:focus-visible{outline:3px solid #416bdb
 #stage .in{position:relative;display:grid;grid-template:"scene top" auto "scene panel" 1fr/minmax(0,1.32fr) minmax(0,1fr);column-gap:clamp(16px,3vw,44px);padding-bottom:26px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .top{grid-area:top;padding-top:clamp(22px,4vw,44px);display:grid;gap:10px;align-content:start;position:relative;z-index:2}.top p{font-size:18px;font-weight:500;color:var(--mid)}#pt b{font-weight:500;color:var(--mid)}
-#prog{display:grid;gap:4px;margin:4px 0 14px}#inbox{justify-self:start;font-size:16px;margin-top:6px}#bar{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;width:min(100%,220px)}#bar svg{display:block;width:100%;overflow:visible}#bar circle.bud{fill:light-dark(#ffffff,#ffffff40)}#bar use{transform:scale(0);transition:transform .5s cubic-bezier(.3,1.7,.5,1)}#bar .on use{transform:none}#bar .on .bud{opacity:0}
+#prog{display:grid;gap:4px;margin:4px 0 14px}#inbox{justify-self:start;font-size:16px;margin-top:6px}#bar{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;width:min(100%,220px)}#bar svg{display:block;width:100%;overflow:visible}#bar circle.bud{fill:#ffffff}#bar use{transform:scale(0);transition:transform .5s cubic-bezier(.3,1.7,.5,1)}#bar .on use{transform:none}#bar .on .bud{opacity:0}
 #warm{position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);display:flex;gap:6px;align-items:center;background:var(--card);border-radius:14px;padding:3px 13px;font-size:16px;white-space:nowrap;box-shadow:0 3px 12px #6b4a3c30}#warm svg{width:16px;fill:var(--red)}
 .toF svg{width:34px;height:24px}.toF{display:inline-flex;gap:8px;align-items:center;justify-content:center}#sign{left:-1%;bottom:-4%;width:31%;overflow:visible}#sign text{font-family:Jua,var(--fr);font-weight:400;fill:#5a333a}.pk{cursor:pointer;outline:0}.pk g{transition:transform .25s cubic-bezier(.3,1.7,.5,1);transform-origin:120px 60px}.pk:hover g,.pk:focus-visible g{transform:scale(1.07) rotate(-2deg)}.pk:focus-visible path:first-child{stroke:#416bdb;stroke-width:6}#toF{animation:nudge 6s ease-in-out infinite;transform-origin:120px 40px}@keyframes nudge{0%,82%,100%{transform:none}86%{transform:rotate(-5deg)}90%{transform:rotate(4deg)}94%{transform:rotate(-2deg)}}#mh{cursor:pointer}
 #tree{pointer-events:none}.or,.sp,#mh{pointer-events:auto}
@@ -141,7 +141,7 @@ button:active{transform:translateY(2px)}:focus-visible{outline:3px solid #416bdb
 #cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}#cats span{padding-inline:2px}#cd{margin-top:7px}#say,#warm{font-family:Jua,var(--fr);font-weight:400;letter-spacing:0}#cnt{flex:none}.chips input:checked+span{border-color:var(--c);background:color-mix(in srgb,var(--c) 26%,var(--card));font-weight:600;color:var(--ink)}.chips input:focus-visible+span{outline:3px solid #416bdb;outline-offset:2px}
 #ornp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;--c:var(--now)}#ornp span{padding:3px 0 5px;font-size:13px;line-height:1.2;--b:var(--red)}#ornp input:checked+span{border-color:var(--red);background:var(--field)}.ch{width:100%;max-width:54px;height:54px;display:block}@media(max-width:480px){#ornp{grid-template-columns:repeat(3,minmax(0,1fr))}}
 textarea,input[type=text]{width:100%;font:inherit;color:inherit;background:var(--field);border:2px solid var(--line);border-radius:14px;padding:10px 14px}textarea{resize:none;min-height:76px;field-sizing:content;overflow:hidden;display:block}::placeholder{color:var(--soft);opacity:.85}
-#pre button{font:500 15px "Pretendard Variable",sans-serif;min-height:44px;padding:4px 13px;background:var(--field);color:var(--ink)}#pre{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}#own{display:flex;gap:8px;width:100%}#own input{flex:1}#own button{flex:none}#got{display:grid;gap:6px;width:100%}#got span{background:var(--field);border-radius:14px 14px 14px 4px;padding:6px 14px;justify-self:start;text-align:start}#got span:nth-child(even){justify-self:end;border-radius:14px 14px 4px 14px}#give{display:grid;gap:10px;width:100%}#err{color:light-dark(#b3121f,#ffb0ae);font-weight:500}.meta{display:flex;justify-content:space-between;gap:12px;margin-top:6px}
+#pre button{font:500 15px "Pretendard Variable",sans-serif;min-height:44px;padding:4px 13px;background:var(--field);color:var(--ink)}#pre{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}#own{display:flex;gap:8px;width:100%}#own input{flex:1}#own button{flex:none}#got{display:grid;gap:6px;width:100%}#got span{background:var(--field);border-radius:14px 14px 14px 4px;padding:6px 14px;justify-self:start;text-align:start}#got span:nth-child(even){justify-self:end;border-radius:14px 14px 4px 14px}#give{display:grid;gap:10px;width:100%}#err{color:#b3121f;font-weight:500}.meta{display:flex;justify-content:space-between;gap:12px;margin-top:6px}
 .big{display:grid;gap:14px;justify-items:center;text-align:center;outline:0}.big .ch{max-width:none;width:120px;height:120px}#note{gap:11px}#note>.ch{width:84px;height:84px}.big .q{font-size:clamp(23px,2.6vw,29px);line-height:1.4}.tag{border-radius:9px;padding:2px 12px;background:color-mix(in srgb,var(--c) 28%,var(--card));font-weight:500;color:var(--mid)}
 ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;width:100%}ol li{display:flex;gap:10px;align-items:center;background:var(--field);border-radius:12px;padding:6px 12px 6px 6px}#bl .ch{width:44px;height:44px;flex:none}ol b{margin-inline-start:auto;flex:none;font-size:14px;font-weight:500;color:var(--soft)}
 </style>
@@ -177,9 +177,9 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 <div id="luck" tabindex="-1" hidden><div id="slip"><h3 id="fk"></h3><p id="ft" class="jua"></p><p id="fi"></p></div>
 <p class="s" style="text-align:center"><span id="dex"></span></p>
 <div class="row"><button type="button" id="give1">나도 덕담 달기</button><button type="button" class="sub" id="again">하나 더 뽑기</button><button type="button" class="sub" id="copy">덕담 복사</button><button type="button" class="sub" id="mk" hidden>소원 카드 만들기</button><button type="button" class="sub fresh">내 소원 달기</button></div></div>
-<div id="card" class="big" tabindex="-1" hidden><img id="ci" alt=""><p class="s">그림을 길게 눌러도 저장할 수 있어요.</p><div class="row mid"><button type="button" id="cs">이미지 저장</button><button type="button" class="sub" id="cl">주소 복사</button><button type="button" class="sub" id="cb">돌아가기</button></div></div>
+<div id="card" class="big" tabindex="-1" hidden><img id="ci" alt=""><p class="shareMsg" role="status" id="cardMsg"></p><p class="s">그림을 길게 눌러도 저장할 수 있어요.</p><div class="row mid"><button type="button" id="sendCard" hidden>카드 공유</button><button type="button" id="cs">이미지 저장</button><button type="button" class="sub" id="cl">주소 복사</button><button type="button" class="sub" id="cb">돌아가기</button></div></div>
 <div id="note" class="big" tabindex="-1" hidden><button type="button" class="bk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5L8 12L15 19"/></svg>돌아가기</button><svg class="ch" viewBox="-40 -40 80 80" id="ni" aria-hidden="true"></svg><span class="tag" id="nc"></span><p id="nt" class="jua q"></p><p class="s" id="nw"></p><div id="got" aria-label="받은 덕담"></div>
-<div id="give"><b>이 소원에 덕담을 달아주세요</b><div id="pre"></div><form id="own" novalidate><input type="text" id="msg" maxlength="30" autocomplete="off" aria-label="덕담 직접 쓰기" placeholder="직접 쓰기 (30자)"><button>달기</button></form><p id="merr" role="alert" hidden style="color:light-dark(#b3121f,#ffb0ae)"></p></div>
+<div id="give"><b>이 소원에 덕담을 달아주세요</b><div id="pre"></div><form id="own" novalidate><input type="text" id="msg" maxlength="30" autocomplete="off" aria-label="덕담 직접 쓰기" placeholder="직접 쓰기 (30자)"><button>달기</button></form><p id="merr" role="alert" hidden style="color:#b3121f"></p></div>
 <p id="lt" class="s"></p><div class="row mid" id="done"><button type="button" id="mk2">소원 카드 만들기</button><button type="button" id="gift">풀리양의 선물 쿠키 열기</button><button type="button" id="more">다른 소원에도 달기</button><button type="button" class="sub fresh">내 소원 달기</button></div></div>
 <div id="bloom" class="big" tabindex="-1" hidden><h2 id="bt"></h2><p>열 개의 소원이 모두 모였어요. 덕담을 가장 많이 받은 소원이에요.</p><ol id="bl"></ol><div class="row mid"><button type="button" id="bn"></button><button type="button" class="sub" id="bx">숲에서 보기</button></div></div>
 <div id="list" tabindex="-1" hidden><h2 id="lh"></h2><p id="lp"></p><ol id="ll"></ol><div class="row"><button type="button" class="fresh">내 소원 달기</button><button type="button" class="sub toF">숲으로 돌아가기</button></div></div>
@@ -190,12 +190,12 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 <style>
 #list{display:grid;gap:12px;outline:0}#list h2{font-size:28px}#ll{max-height:322px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;gap:7px}#ll li{padding:0;background:none}#ll button{display:flex;gap:10px;align-items:center;width:100%;font:500 16px/1.4 "Pretendard Variable",sans-serif;text-align:start;background:var(--field);color:var(--ink);padding:5px 14px 5px 6px;border-radius:12px}#ll .ch{width:40px;height:40px;flex:none}#ll b{margin-inline-start:auto;flex:none;font-size:14px;font-weight:500;color:var(--soft)}
 #stage .in.away{position:absolute;inset:0 0 auto;visibility:hidden;pointer-events:none}#stage .in{transition:transform .6s ease-in}#stage .in.up{transform:scale(.5) translateY(30%)}#stage .in.down{animation:down .7s ease-out}@keyframes down{from{transform:scale(1.3)}}
-#wood{position:relative;outline:0;--lg:light-dark(#b7e19a,#3b7166);--ld:light-dark(#a3d585,#336358);--pt:light-dark(#f8e7c0,#8d88ad);--pe:light-dark(#e4cb95,#6b668f);--pd:light-dark(#a4def4,#4c69ad)}
+#wood{position:relative;outline:0;--lg:#b7e19a;--ld:#a3d585;--pt:#f8e7c0;--pe:#e4cb95;--pd:#a4def4}
 .fh{padding-block:clamp(22px,4vw,40px) 10px;display:grid;gap:8px;justify-items:center;text-align:center;position:relative;z-index:2}.fh h2{font-size:clamp(34px,4.6vw,52px)}.fh p{padding-inline:16px;font-size:18px;font-weight:500}.fh .sub{background:var(--card);box-shadow:none}
 #land{position:relative;animation:rise .8s ease-out}@keyframes rise{from{transform:scale(1.5)}}#land.dive{transform:scale(3.2);transition:transform .6s ease-in}#map{display:block;width:100%;--w:#fffdf8;--wd:#f3dfd6}#map text{font-family:var(--fr);font-weight:600}
 .wt{cursor:pointer;outline:0}.tb{transition:transform .25s cubic-bezier(.3,1.7,.5,1)}.wt:hover .tb,.wt:focus-visible .tb{transform:scale(1.09)}.wt:focus-visible .ht{stroke:#416bdb;stroke-width:3}.wt.hey .tb{animation:hey .6s 3}@keyframes hey{40%{transform:translateY(-16px) scale(1.06)}}.ps{animation:bob 1.6s ease-in-out infinite;transform-origin:180px 340px}.wt .lb{fill:var(--card)}.wt .lt{fill:var(--ink)}
 .cd{position:absolute;pointer-events:none;fill:#fff;opacity:.93;animation:cd 17s ease-in-out infinite alternate}@keyframes cd{to{transform:translateX(70px)}}
-#veil{position:fixed;inset:0;z-index:30;overflow:hidden;pointer-events:none;visibility:hidden;transition:visibility 0s .6s}#veil.on{visibility:visible;transition:none;pointer-events:auto}#veil i{position:absolute;width:76vmax;height:76vmax;border-radius:50%;background:light-dark(#fff,#8f97cf);transition:transform .55s ease-in-out}#veil i:nth-child(odd){left:calc(20% - 38vmax);transform:translateX(-120vmax)}#veil i:nth-child(even){left:calc(80% - 38vmax);transform:translateX(120vmax)}#veil.on i{transform:none!important}#veil i:nth-child(3n){background:light-dark(#eef8fe,#7f88c4)}
+#veil{position:fixed;inset:0;z-index:30;overflow:hidden;pointer-events:none;visibility:hidden;transition:visibility 0s .6s}#veil.on{visibility:visible;transition:none;pointer-events:auto}#veil i{position:absolute;width:76vmax;height:76vmax;border-radius:50%;background:#fff;transition:transform .55s ease-in-out}#veil i:nth-child(odd){left:calc(20% - 38vmax);transform:translateX(-120vmax)}#veil i:nth-child(even){left:calc(80% - 38vmax);transform:translateX(120vmax)}#veil.on i{transform:none!important}#veil i:nth-child(3n){background:#eef8fe}
 </style>
 <div id="wood" tabindex="-1" aria-label="풀리양의 소원나무 숲" hidden>
 <div class="in2 fh"><h2>풀리양의 소원나무 숲</h2><p id="fs"></p><div class="row mid"><button type="button" id="fb">나무로 돌아가기</button><button type="button" class="sub" id="fw">내 소원 찾기</button></div></div>
@@ -205,6 +205,18 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 </section>
 
 <style>
+#wishStats{background:var(--card);border-radius:24px;padding:clamp(18px,3vw,32px);margin-bottom:36px;display:grid;grid-template-columns:1fr 1.1fr;gap:24px 6%;align-items:center;box-shadow:0 5px 20px #64382809}
+#wishStats h2{font-size:clamp(26px,3vw,34px);margin:6px 0 8px}
+#wishStats .eyebrow{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700;color:#a13748}
+#breakdown{display:grid;gap:12px;font-variant-numeric:tabular-nums}
+.statLine{display:grid;grid-template-columns:2.1em 1fr 3.8em 3.4em;gap:7px;align-items:center;font-size:15px}
+.statLine span,.statLine small{text-align:right}
+.statLine i{background:#f4e6df;height:12px;border-radius:9px;overflow:hidden}
+.statLine i::before{content:"";display:block;background:var(--tone);height:100%;width:var(--portion);border-radius:inherit}
+.invite{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.invite button{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:16px;padding:8px 14px;min-height:44px}
+.shareMsg:not(:empty){display:block;margin-top:8px;color:var(--mid);font-size:14px}
+@media(max-width:760px){#wishStats{grid-template-columns:1fr;gap:18px}.invite button{flex:auto;padding-inline:8px}}
 #wall{padding-block:clamp(32px,4vw,56px)}#wall .hd{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:16px}
 #flt{margin-bottom:18px}#flt i{font-style:normal;opacity:.6}@media(max-width:600px){#flt{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}#flt button{padding-inline:2px}#flt i{display:none}}#flt button,#srt button{font:500 15px "Pretendard Variable",sans-serif;min-height:44px;padding:4px 14px;background:var(--card);color:var(--mid)}#wall button[aria-pressed=true].f{background:var(--ink);color:var(--wall)}
 #ci{display:block;width:min(100%,300px);border-radius:16px;box-shadow:0 6px 22px #6b4a3c40}#net{background:#fff3c9;color:#40232a;border-radius:12px;padding:10px 16px;margin-bottom:14px}#notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
@@ -226,21 +238,21 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
   font-family:Jua,var(--fr);
   font-weight:400;
   letter-spacing:-.015em;
-  color:light-dark(#593531,#fff2e0);
+  color:#593531;
 }
 .top {gap:6px;padding-top:clamp(24px,4vh,44px)}
 .top h1 {font-size:clamp(38px,4.4vw,54px);line-height:1.2}
 #pt {font-size:15px;font-weight:500}
 #fm .chips input:checked + span {
-  border-color:light-dark(#d95468,#ffa2b3);
-  background:light-dark(#ffe2e2,#583851);
+  border-color:#d95468;
+  background:#ffe2e2;
   color:var(--ink);
   font-weight:600;
 }
 #fm .chips span {border-width:2px}
 #fm > .row {display:grid;grid-template-columns:1.5fr 1fr}
 #fm > .row button {padding-inline:4px;font-size:16px}
-#fm > .row button:first-child {font-weight:700;box-shadow:0 3px 0 light-dark(#973346,#ae6179)}
+#fm > .row button:first-child {font-weight:700;box-shadow:0 3px 0 #973346}
 #wall .n p.jua {font-size:18px;line-height:1.55;letter-spacing:-.015em}
 #wall .n {box-shadow:0 4px 14px #6438280a}
 @media(max-width:860px){
@@ -271,7 +283,7 @@ footer {
   font-size:14px;
   line-height:1.75;
   color:var(--soft);
-  background:linear-gradient(var(--wall),light-dark(#ffe1da,#34305a));
+  background:linear-gradient(var(--wall),#ffe1da);
 }
 .farewell {font-size:clamp(22px,3vw,28px);line-height:1.35;margin-bottom:18px}
 .farewell svg {display:block;width:98px;margin:0 auto 12px}
@@ -284,6 +296,19 @@ footer .in {display:grid;gap:6px;text-wrap:balance}
 footer a{color:inherit;text-underline-offset:3px}footer span::before{content:'·';margin-inline:7px}
 </style>
 <section id="wall"><div class="in">
+<section id="wishStats" aria-labelledby="statsTitle">
+  <div>
+    <div class="eyebrow"><svg width="22" height="22" viewBox="-18 -18 36 36" aria-hidden="true"><use href="#flo"/></svg>분야별 소원 통계</div>
+    <h2 id="statsTitle">소원을 모으고 있어요</h2>
+    <p class="s" id="statsInfo"></p>
+    <div class="invite">
+      <button type="button" id="invite"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 10L16 5M8 14L16 19"/><circle cx="5" cy="12" r="3"/><circle cx="19" cy="4" r="3"/><circle cx="19" cy="20" r="3"/></svg>친구에게 공유</button>
+      <button class="sub" type="button" id="copyTree">링크 복사</button>
+    </div>
+    <p role="status" class="shareMsg" id="shareMsg"></p>
+  </div>
+  <div id="breakdown"></div>
+</section>
 <div class="hd"><h2>나무에 달린 새해 소원</h2><div id="srt" class="row" role="group" aria-label="정렬"><button type="button" class="f" data-s="new" aria-pressed="true">최신순</button><button type="button" class="f" data-s="like" aria-pressed="false">덕담 많은 순</button></div></div>
 <p id="net" role="status" hidden>연결이 잠시 끊겼어요. 다시 연결하고 있어요.</p>
 <div id="flt" class="row" role="group" aria-label="분야별로 보기"></div>
@@ -467,7 +492,21 @@ function draw(){const L=on(no),taken=new Set(L.map(n=>n.spot)),left=FULL-L.lengt
  POP.forEach(e=>{if(!L.some(n=>n.id===e.dataset.id&&!n.gone))e.hidden=true});
  $('spots').innerHTML=SPOTS.map(([x,y],i)=>taken.has(i)?'':`<g class="sp" data-i="${i}" tabindex="0" role="button" aria-label="빈 자리 ${i+1}" transform="translate(${x} ${y+30})"><circle r="42" fill="transparent"/><circle class="p" r="24"/><path d="M-9 0H9M0-9V9" stroke="#ea505a" stroke-width="5" stroke-linecap="round"/></g>`).join('');
  const up=lvTree===no&&l>lv;lv=l;lvTree=no;if(up)party(l);return up}
-function wall(){$('flt').innerHTML=[['all','전체'],...Object.entries(CATS).map(([k,c])=>[k,c.n])].map(([k,n])=>`<button type="button" class="f" data-f="${k}" aria-pressed="${k===flt}">${n} <i>${live().filter(x=>k==='all'||C(x.c)===CATS[k]).length}</i></button>`).join('');
+// 필터 및 페이지 수와 관계없이 참여자가 남긴 소원만 집계합니다.
+const ours=new Set(SEEDS.map(n=>n.id));
+function updateStats(){
+ const data=live().filter(n=>!ours.has(n.id)), total=data.length;
+ const unavailable=LIVE&&!$('net').hidden&&!total;
+ $('statsTitle').textContent=unavailable?'연결을 기다리고 있어요':total?'소원 '+total.toLocaleString('ko-KR')+'개가 모였어요':'첫 소원을 기다려요';
+ $('statsInfo').textContent=(LIVE?'전체 나무':'이 브라우저에 저장한 소원')+' 기준이에요. 풀리양이 걸어둔 소원은 뺐어요.';
+ $('breakdown').innerHTML=unavailable?'':Object.values(CATS).map(c=>{
+   const count=data.filter(n=>C(n.c)===c).length;
+   const pct=total?100*count/total:0;
+   const label=pct>0&&pct<0.1?'0.1% 미만':Number(pct.toFixed(1))+'%';
+   return '<div class="statLine"><b>'+c.n+'</b><i aria-hidden="true" style="--tone:'+c.c+';--portion:'+pct+'%"></i><span>'+count+'개</span><small>'+label+'</small></div>';
+ }).join('');
+}
+function wall(){updateStats();$('flt').innerHTML=[['all','전체'],...Object.entries(CATS).map(([k,c])=>[k,c.n])].map(([k,n])=>`<button type="button" class="f" data-f="${k}" aria-pressed="${k===flt}">${n} <i>${live().filter(x=>k==='all'||C(x.c)===CATS[k]).length}</i></button>`).join('');
  const L=live().filter(n=>flt==='all'||C(n.c)===CATS[flt]).sort((a,b)=>srt==='like'?b.msgs.length-a.msgs.length:b.at-a.at);$('mw').hidden=L.length<=lim;$('mw').textContent=`소원 ${L.length-lim}개 더 보기`;
  $('notes').innerHTML=L.slice(0,lim).map(n=>{const m=n.msgs.at(-1);return`<article class="n" style="--c:${C(n.c).c}"><div class="meta">${icon(n)}<b>${C(n.c).n}</b><span style="margin-inline-start:auto">${mine(n.id)?'내 소원':''}</span></div><p class="jua">${esc(n.t)}</p>${m?`<p class="last">${esc(m.t)}</p>`:''}<div class="meta"><span>${esc(n.w)}</span>${mine(n.id)?`<button type="button" data-d="${esc(n.id)}">지우기</button>`:`<button type="button" data-o="${esc(n.id)}">${me.sent[n.id]?'덕담 달았어요':'덕담 달기'} ${n.msgs.length}</button>`}</div></article>`}).join('')||'<p>아직 이 분야의 소원이 없어요. 첫 소원을 달아보세요.</p>'}
 function inbox(){const L=live().filter(n=>mine(n.id)&&n.msgs.length>(me.got[n.id]||0)),k=L.reduce((a,n)=>a+n.msgs.length-(me.got[n.id]||0),0);$('inbox').hidden=!k;$('inbox').textContent=`내 소원에 새 덕담 ${k}개가 왔어요`;$('inbox').dataset.id=L[0]?.id||''}
@@ -558,9 +597,40 @@ async function makeCard(n){const S=1080,c=document.createElement('canvas');c.wid
  L.forEach((t,i)=>x.fillText(t,540,450+(i-(L.length-1)/2)*z*1.35+z*.1));F(32,500);x.fillStyle='#755760';x.fillText(`${n.w} · ${tn(n.tree)}`,540,612);
  x.drawImage(orn,455,190,170,170);x.drawImage(sheep,335,628,388,397);[[150,760,90],[890,740,110],[800,880,70],[230,900,64]].forEach(([a,b,w])=>x.drawImage(flo,a,b,w,w));F(34,700);x.fillStyle='#40232a';x.fillText('2027 새해 소원',540,1062);
  return c.toDataURL('image/png')}
-async function showCard(n){if(!n)return;try{$('ci').src=await makeCard(n)}catch(e){return}$('ci').alt=`소원 카드: ${n.t}`;$('cl').textContent='주소 복사';mood('happy');say('자랑하고 싶은 소원이양!');show('card')}
+// 공유하는 주소에 입력 내용, 쿼리, 개인 식별자는 넣지 않습니다.
+const treeURL='https://csh-scl.github.io/puliyang-tree/';
+async function copyTreeLink(status){
+ try{await navigator.clipboard.writeText(treeURL);status.textContent='링크를 복사했어요. 카카오톡 등에 붙여 넣어 주세요.'}
+ catch{status.textContent='이 주소를 복사해 주세요. '+treeURL}
+}
+$('copyTree').onclick=()=>copyTreeLink($('shareMsg'));
+$('invite').onclick=async()=>{
+ const status=$('shareMsg');
+ status.textContent='';
+ if(navigator.share){
+  try{await navigator.share({title:document.title,text:'새해에 바뀌면 좋을 행정 불편, 풀리양의 소원나무에 함께 걸어요!',url:treeURL});return}
+  catch(e){if(e.name==='AbortError')return}
+ }
+ await copyTreeLink(status);
+};
+let cardFile;
+function prepareCard(){
+ $('cardMsg').textContent='';
+ $('sendCard').hidden=true;
+ if(!navigator.share||!navigator.canShare)return;
+ try{
+  const bytes=Uint8Array.from(atob($('ci').src.split(',')[1]),ch=>ch.charCodeAt(0));
+  cardFile=new File([bytes],'puliyang-wish.png',{type:'image/png'});
+  $('sendCard').hidden=!navigator.canShare({files:[cardFile]});
+ }catch{}
+}
+$('sendCard').onclick=async()=>{
+ try{await navigator.share({files:[cardFile]})}
+ catch(e){if(e.name!=='AbortError')$('cardMsg').textContent='이미지를 저장한 뒤 공유해 주세요.'}
+};
+async function showCard(n){if(!n)return;try{$('ci').src=await makeCard(n)}catch(e){return}$('ci').alt=`소원 카드: ${n.t}`;prepareCard();$('cl').textContent='주소 복사';mood('happy');say('자랑하고 싶은 소원이양!');show('card')}
 $('mk').onclick=()=>showCard(lastWish());$('mk2').onclick=()=>showCard(notes.find(n=>n.id===sel));
-$('cs').onclick=()=>{const a=document.createElement('a');a.href=$('ci').src;a.download='puliyang-wish.png';a.click()};$('cl').onclick=async()=>{try{await navigator.clipboard.writeText(location.href.split('#')[0]);$('cl').textContent='복사했어요'}catch(e){$('cl').textContent='복사하지 못했어요'}};$('cb').onclick=()=>{mood();show('fm')};
+$('cs').onclick=()=>{const a=document.createElement('a');a.href=$('ci').src;a.download='puliyang-wish.png';a.click()};$('cl').onclick=()=>copyTreeLink($('cardMsg'));$('cb').onclick=()=>{mood();show('fm')};
 
 /* 꽃이 다 폈을 때 */
 function bloom(){bloomed=false;$('bt').textContent=`${tn(no)}가 활짝 피었어요`;$('bl').innerHTML=on(no).filter(n=>!n.gone).sort((a,b)=>b.msgs.length-a.msgs.length).slice(0,3).map(n=>`<li>${icon(n)}<span>${esc(n.t)}</span><b>덕담 ${n.msgs.length}</b></li>`).join('');$('bn').textContent=`${no+2}호 나무 심기`;show('bloom');mood('happy','gold');say('다행이도 축하하러 왔양!');hearts(14);boom(70,['#ffabc2','#ffd9e2','#fff','#fac641']);if(small())go($('scene'),'start')}
@@ -582,10 +652,10 @@ function woods(){const W=$('land').clientWidth;if(!W)return;const N=Math.max(las
  const P=[[-40,place[0][1]+20],...place,[rows%2?W+40:-40,place.at(-1)[1]+26]];let d='M'+P[0];for(let i=0;i<P.length-1;i++){const a=P[i-1]||P[i],b=P[i],c=P[i+1],e=P[i+2]||c;d+=`C${(b[0]+(c[0]-a[0])/6).toFixed(1)} ${(b[1]+(c[1]-a[1])/6+8).toFixed(1)} ${(c[0]-(e[0]-b[0])/6).toFixed(1)} ${(c[1]-(e[1]-b[1])/6+8).toFixed(1)} ${c[0].toFixed(1)} ${(c[1]+6).toFixed(1)}`}
  let g='';for(let i=0;i<rows*5;i++)g+=`<ellipse cx="${rnd(i+40)*W|0}" cy="${(70+rnd(i+80)*(H-90))|0}" rx="${50+rnd(i)*80|0}" ry="${16+rnd(i+5)*18|0}" fill="var(--ld)"/>`;
  let o='';for(let q=0;q<rows;q++)for(let c=1;c<col;c++){const i=q*9+c,x=x0+c*cw+(rnd(i+20)-.5)*24,y=top+q*rh-rh*.42+(rnd(i+30)-.5)*18,v=(i*3+q)%5;if(y<78)continue;
-  o+=v===0?`<g><ellipse cx="${x}" cy="${y}" rx="${36*k}" ry="${14*k}" fill="var(--pt)"/><ellipse cx="${x}" cy="${y}" rx="${31*k}" ry="${11*k}" fill="var(--pd)"/><path d="M${x-14*k} ${y-2}h${12*k}M${x+2*k} ${y+4}h${13*k}" stroke="#fff" stroke-opacity=".75" stroke-width="2.500" stroke-linecap="round"/></g>`:v===1||v===3?`<path d="${puff(x,y,10*k,7)}${puff(x+15*k,y+4,8*k,7)}" fill="light-dark(#8ccb76,#4f8f74)"/>`:`<g transform="translate(${x} ${y}) scale(${.46*k})"><use href="#flo"/><use href="#flo" x="34" y="13"/><use href="#flo" x="-28" y="17"/></g>`}
+  o+=v===0?`<g><ellipse cx="${x}" cy="${y}" rx="${36*k}" ry="${14*k}" fill="var(--pt)"/><ellipse cx="${x}" cy="${y}" rx="${31*k}" ry="${11*k}" fill="var(--pd)"/><path d="M${x-14*k} ${y-2}h${12*k}M${x+2*k} ${y+4}h${13*k}" stroke="#fff" stroke-opacity=".75" stroke-width="2.500" stroke-linecap="round"/></g>`:v===1||v===3?`<path d="${puff(x,y,10*k,7)}${puff(x+15*k,y+4,8*k,7)}" fill="#8ccb76"/>`:`<g transform="translate(${x} ${y}) scale(${.46*k})"><use href="#flo"/><use href="#flo" x="34" y="13"/><use href="#flo" x="-28" y="17"/></g>`}
  $('map').setAttribute('viewBox',`0 0 ${W} ${H}`);$('map').style.height=H+'px';
  $('map').innerHTML=`<path d="M0 52C${W*.2} 8 ${W*.36} 10 ${W*.52} 30S${W*.84} 60 ${W} 22V${H+2}H0Z" fill="var(--lg)"/>${g}<path d="${d}" fill="none" stroke="var(--pe)" stroke-width="${30*k}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="var(--pt)" stroke-width="${24*k}" stroke-linecap="round"/>${o}`+
-  place.map(([x,y],i)=>i>=N?`<g transform="translate(${x.toFixed(1)} ${(y+4).toFixed(1)}) scale(${k})"><ellipse rx="26" ry="10" fill="light-dark(#d9b98a,#5e5878)" stroke="light-dark(#b9925f,#7d779c)" stroke-width="2" stroke-dasharray="5 4"/><path d="M0 0V-13M0-9q-10 0-10-9 10 0 10 9M0-11q0-9 10-9 0 9-10 9" fill="light-dark(#79bf63,#6fb98f)" stroke="light-dark(#5a9c49,#4f8f74)" stroke-width="2"/>${i===N?`<text y="29" text-anchor="middle" font-size="${13.500/Math.min(1,k)}" fill="var(--ink)">다음 나무 자리</text>`:''}</g>`:'').join('')+
+  place.map(([x,y],i)=>i>=N?`<g transform="translate(${x.toFixed(1)} ${(y+4).toFixed(1)}) scale(${k})"><ellipse rx="26" ry="10" fill="#d9b98a" stroke="#b9925f" stroke-width="2" stroke-dasharray="5 4"/><path d="M0 0V-13M0-9q-10 0-10-9 10 0 10 9M0-11q0-9 10-9 0 9-10 9" fill="#79bf63" stroke="#5a9c49" stroke-width="2"/>${i===N?`<text y="29" text-anchor="middle" font-size="${13.500/Math.min(1,k)}" fill="var(--ink)">다음 나무 자리</text>`:''}</g>`:'').join('')+
   place.map((p,i)=>[p,i]).filter(([,i])=>i<N).sort((a,b)=>a[0][1]-b[0][1]).map(([[x,y],t])=>{const L=on(t),ok=full(t),m=L.some(n=>mine(n.id)&&!n.gone),nm=many?'':nick(t),tx=(nm?(ok||W>=560?`${t+1}호 `:'')+nm:`${t+1}호`)+(ok?'':` ${L.length}/${FULL}`),f=14/Math.min(1,k),w=tx.length*f*(nm?ok?.8:.74:.62)+18;return`<g class="wt" data-t="${t}" tabindex="0" role="button" aria-label="${tn(t)}, ${ok?'활짝 피었어요':'자라는 중이에요'}. 소원 ${L.length}개, 덕담 ${warm(t)}개${m?', 내 소원이 있어요':''}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${k.toFixed(3)})"><rect class="ht" x="-58" y="-126" width="116" height="164" rx="16" fill="transparent"/><g class="tb">${plant(t,many)}${ok&&!many?'<path d="M3-13C14-15 20-21 30-22S45-25 50-29M37-23q5 3 9 2" fill="none" stroke="var(--wood)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><use href="#dhi" x="-62" y="-38"/><use href="#bbi" x="23" y="-49.500"/>':''}</g><rect class="lb" x="${-w/2}" y="12" width="${w}" height="${f+9}" rx="${(f+9)/2}"/><text class="lt" y="${12+f*1.18}" text-anchor="middle" font-size="${f}">${tx}</text>${t===cur?'<g transform="translate('+(x+92*k>W?-90:28)+' -54) scale(.175)"><g class="ps">'+mini(level(warm(t)))+'</g></g>':''}</g>`}).join('');
  const all=live();$('fs').textContent='소원 열 개가 모이면 나무 한 그루가 활짝 피어요.';$('fw').hidden=!all.some(n=>mine(n.id))}
 const CLOUD='<path d="M22 60C-6 58-4 26 24 28C28 2 66-4 78 18C96 2 128 10 126 34C152 34 152 62 128 62Z"/>';
