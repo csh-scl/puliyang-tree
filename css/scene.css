@@ -1,0 +1,805 @@
+/* 장면: 하늘, 나무, 장식, 풀리양, 다행이, 이정표 */
+#stage {
+  position: relative;
+  background: linear-gradient(var(--sky), var(--sky2) min(760px, 80%));
+  overflow: hidden;
+  overflow: clip;
+}
+#stage .in {
+  position: relative;
+  display: grid;
+  grid-template: "scene top" auto "scene panel" 1fr / minmax(0, 1.32fr) minmax(0, 1fr);
+  column-gap: clamp(16px, 3vw, 44px);
+  padding-bottom: 26px;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.top {
+  grid-area: top;
+  padding-top: clamp(22px, 4vw, 44px);
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  position: relative;
+  z-index: 2;
+}
+.top p {
+  font-size: 18px;
+  font-weight: 500;
+}
+#prog {
+  display: grid;
+  gap: 4px;
+  margin: 4px 0 14px;
+}
+#inbox {
+  justify-self: start;
+  font-size: 16px;
+  margin-top: 6px;
+}
+#bar {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 4px;
+  max-width: 340px;
+}
+#bar svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+#bar circle.bud {
+  fill: light-dark(#ffffff, #ffffff40);
+}
+#bar use {
+  transform: scale(0);
+  transition: transform 0.5s cubic-bezier(0.3, 1.7, 0.5, 1);
+}
+#bar .on use {
+  transform: none;
+}
+#bar .on .bud {
+  opacity: 0;
+}
+#warm {
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  background: var(--card);
+  border-radius: 14px;
+  padding: 3px 13px;
+  font-size: 16px;
+  white-space: nowrap;
+  box-shadow: 0 3px 12px #6b4a3c30;
+}
+#warm svg {
+  width: 16px;
+  fill: var(--red);
+}
+.toF svg {
+  width: 34px;
+  height: 24px;
+}
+.toF {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+#sign {
+  left: -1%;
+  bottom: -4%;
+  width: 31%;
+  overflow: visible;
+}
+#sign text {
+  font-family: Jua, sans-serif;
+  fill: #5a333a;
+}
+.pk {
+  cursor: pointer;
+  outline: 0;
+}
+.pk g {
+  transition: transform 0.25s cubic-bezier(0.3, 1.7, 0.5, 1);
+  transform-origin: 120px 60px;
+}
+.pk:hover g,
+.pk:focus-visible g {
+  transform: scale(1.07) rotate(-2deg);
+}
+.pk:focus-visible path:first-child {
+  stroke: #416bdb;
+  stroke-width: 6;
+}
+#toF {
+  animation: nudge 6s ease-in-out infinite;
+  transform-origin: 120px 40px;
+}
+@keyframes nudge {
+  0%,
+  82%,
+  100% {
+    transform: none;
+  }
+  86% {
+    transform: rotate(-5deg);
+  }
+  90% {
+    transform: rotate(4deg);
+  }
+  94% {
+    transform: rotate(-2deg);
+  }
+}
+#mh {
+  cursor: pointer;
+}
+#tree {
+  pointer-events: none;
+}
+.or,
+.sp,
+#mh {
+  pointer-events: auto;
+}
+#peek {
+  width: 18.4%;
+  aspect-ratio: 50/46.6;
+  opacity: 0;
+  cursor: pointer;
+  transform: translate(-50%, -50%) translateY(calc((1 - var(--k, 0)) * 92%)) rotate(var(--r, 0deg));
+  transition:
+    transform 0.3s cubic-bezier(0.5, 0, 0.8, 0.5),
+    opacity 0.1s 0.2s;
+}
+#peek svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+#peek.up {
+  opacity: 1;
+  transition: transform 0.5s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+#peek.up svg {
+  animation: nod 1.5s ease-in-out infinite;
+  transform-origin: 50% 90%;
+}
+#peek.got svg {
+  animation: hop3 0.45s ease-out;
+}
+.still #peek svg {
+  animation: none !important;
+}
+.placing #peek {
+  pointer-events: none;
+  opacity: 0.3;
+}
+@keyframes nod {
+  0%,
+  to {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+@keyframes hop3 {
+  40% {
+    transform: translateY(-16%) rotate(6deg);
+  }
+}
+#dah {
+  left: 29%;
+  bottom: 1.6%;
+  width: 25.5%;
+  cursor: pointer;
+}
+#dah > i {
+  position: absolute;
+  left: 26%;
+  right: 12%;
+  bottom: -3%;
+  height: 9%;
+  border-radius: 50%;
+  background: #2a0d16;
+  opacity: 0.16;
+}
+#dah div {
+  position: relative;
+}
+#dah img {
+  display: block;
+  width: 100%;
+}
+#dah .j2 {
+  position: absolute;
+  left: 0.3%;
+  bottom: 0;
+  width: 109.4%;
+  max-width: none;
+  opacity: 0;
+}
+#dah.joy .j1 {
+  opacity: 0;
+}
+#dah.joy .j2 {
+  opacity: 1;
+}
+#dah.come {
+  animation: come 1.74s linear;
+}
+#dah.come div {
+  animation: skip 0.29s cubic-bezier(0.2, 0.6, 0.5, 1) 6 alternate;
+}
+#dah.hey div {
+  animation: hop3 0.5s ease-out;
+}
+@keyframes come {
+  from {
+    transform: translateX(-230%);
+  }
+}
+@keyframes skip {
+  to {
+    transform: translateY(-14%);
+  }
+}
+.placing #sign {
+  opacity: 0.45;
+  pointer-events: none;
+}
+#scene {
+  grid-area: scene;
+  position: relative;
+  width: min(100%, 82vh);
+  min-width: min(100%, 430px);
+  justify-self: center;
+  align-self: start;
+  aspect-ratio: 760/850;
+  margin-top: 10px;
+}
+#scene > * {
+  position: absolute;
+}
+#tree {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+#gd {
+  left: 50%;
+  top: 83%;
+  width: max(240vw, 1500px);
+  transform: translateX(-50%);
+  height: 3000px;
+}
+#gd svg {
+  display: block;
+  width: 100%;
+  height: 110px;
+  margin-bottom: -1px;
+}
+#gd svg,
+#gd div {
+  fill: var(--gc);
+  background: none;
+}
+#gd div {
+  background: var(--gc);
+  height: 100%;
+}
+#gd,
+#far {
+  --gc: color-mix(in oklab, var(--grass) var(--gp, 0%), var(--snow));
+}
+#far {
+  left: 50%;
+  top: 75%;
+  width: max(240vw, 1500px);
+  transform: translateX(-50%);
+  height: 190px;
+  fill: color-mix(in oklab, var(--gc) 62%, var(--sky2));
+}
+#mini {
+  left: -2%;
+  top: 72.8%;
+  width: 46%;
+  display: flex;
+  gap: 2%;
+}
+#mini svg {
+  width: 23%;
+  overflow: visible;
+}
+#ors text {
+  fill: #fffdf9;
+}
+.cl {
+  transition: fill 0.9s;
+}
+.fl {
+  transform: scale(0);
+  transition: transform 0.5s cubic-bezier(0.3, 1.7, 0.5, 1);
+}
+.fl.on {
+  transform: none;
+}
+#snow {
+  fill: none;
+  stroke: #fff;
+  stroke-linecap: round;
+  transition: opacity 0.8s;
+}
+.or {
+  cursor: pointer;
+  outline: 0;
+}
+.or > g {
+  animation: sway 3.6s ease-in-out infinite;
+  animation-delay: var(--d);
+}
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+.or.new > g {
+  animation: drop 0.9s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+@keyframes drop {
+  0% {
+    transform: translateY(-120px) scale(0.3);
+    opacity: 0;
+  }
+  60% {
+    transform: rotate(14deg);
+  }
+  80% {
+    transform: rotate(-8deg);
+  }
+}
+.or:hover .bd,
+.or.sel .bd {
+  transform: scale(1.14);
+}
+.bd {
+  transition: transform 0.2s;
+}
+.or:focus-visible .hit {
+  stroke: #416bdb;
+  stroke-width: 5;
+}
+.placing .or {
+  opacity: 0.45;
+  pointer-events: none;
+}
+.sp {
+  cursor: pointer;
+  outline: 0;
+  display: none;
+}
+.placing .sp {
+  display: inline;
+}
+.sp .p {
+  fill: #fff;
+  stroke: var(--red);
+  stroke-width: 5;
+  stroke-dasharray: 9 7;
+  animation: pulse 1.2s ease-in-out infinite;
+}
+@keyframes pulse {
+  50% {
+    transform: scale(1.18);
+  }
+}
+.sp:hover .p,
+.sp:focus-visible .p {
+  fill: #fce28b;
+  stroke-dasharray: none;
+}
+.st {
+  animation: flap 2.8s ease-in-out infinite;
+  animation-delay: var(--d);
+}
+@keyframes flap {
+  0%,
+  100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+.st.new {
+  animation: tie 1s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+@keyframes tie {
+  0% {
+    transform: translate(60px, 120px) scale(0.2) rotate(80deg);
+    opacity: 0;
+  }
+  70% {
+    transform: rotate(-14deg);
+  }
+}
+#land .pop {
+  position: absolute;
+}
+:is(#scene, #land) .pop {
+  z-index: 3;
+  transform: translate(-50%, -100%);
+  width: max-content;
+  max-width: min(230px, 48vw);
+  min-height: 0;
+  padding: 5px 14px 6px;
+  border-radius: 12px;
+  font-size: 16px;
+  line-height: 1.35;
+  background: #fff8dd;
+  color: #40232a;
+  box-shadow: 0 4px 14px #6b4a3c40;
+  animation: pop 0.45s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+.pop::after {
+  content: "";
+  position: absolute;
+  left: calc(50% + var(--t, 0px) - 6px);
+  top: calc(100% - 1px);
+  border: 6px solid transparent;
+  border-top-color: #fff8dd;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -80%) scale(0.5);
+  }
+}
+.placing .pop {
+  display: none;
+}
+@media (max-width: 600px) {
+  :is(#scene, #land) .pop {
+    font-size: 14px;
+    padding: 4px 11px 5px;
+    max-width: 58vw;
+    text-wrap: balance;
+  }
+}
+#pre button {
+  text-wrap: balance;
+}
+.tw {
+  animation: tw 1.8s ease-in-out infinite;
+}
+@keyframes tw {
+  50% {
+    opacity: 0.15;
+  }
+}
+#who {
+  right: -1%;
+  bottom: 0.5%;
+  width: 43%;
+  display: grid;
+  grid-template-columns: 100%;
+  justify-items: center;
+  container-type: inline-size;
+}
+#sheep {
+  width: 100%;
+  overflow: visible;
+  --w: #fffdf8;
+  --wd: #f3dfd6;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+#sheep:focus:not(:focus-visible) {
+  outline: 0;
+}
+#prop text,
+.or text,
+.ch text {
+  stroke: none;
+}
+#sheep.gold {
+  --w: #fde287;
+  --wd: #eeb450;
+}
+#spark {
+  opacity: 0;
+}
+.gold #spark,
+#who[data-lv="4"] #spark {
+  opacity: 1;
+}
+#sheep :is(.mz, .cap, .f0, .f3, .f4),
+#who:is([data-lv="0"], [data-lv="1"]) .sc,
+#who:not([data-lv="0"], [data-lv="1"]) .nk {
+  display: none;
+}
+#who[data-lv="0"] :is(.cap, .f0),
+#who[data-lv="0"] #sheep:not(.happy, .wow) .mz,
+#who[data-lv="3"] .f3,
+#who[data-lv="4"] .f4,
+#who:is([data-lv="2"], [data-lv="3"], [data-lv="4"]) #sheep:not(.wow) .mh {
+  display: inline !important;
+}
+#who[data-lv="0"] #sheep:not(.happy, .wow) .mo,
+#who:is([data-lv="2"], [data-lv="3"], [data-lv="4"]) #sheep .mo {
+  display: none;
+}
+#who[data-lv="0"] .bl {
+  opacity: 0.35;
+}
+#who[data-lv="0"] #head {
+  animation: cold 2.6s infinite;
+}
+@keyframes cold {
+  0%,
+  40%,
+  100% {
+    transform: none;
+  }
+  5%,
+  15%,
+  25%,
+  35% {
+    transform: translateX(-2.5px);
+  }
+  10%,
+  20%,
+  30% {
+    transform: translateX(2.5px);
+  }
+}
+#who:is([data-lv="3"], [data-lv="4"]) #bob {
+  animation-duration: 1.5s;
+}
+#hearts {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+#hearts svg {
+  position: absolute;
+  bottom: 55%;
+  width: 26px;
+  fill: var(--red);
+  opacity: 0;
+  animation: heart 1.9s ease-out both;
+}
+@keyframes heart {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--x), -190px) scale(1.2);
+  }
+}
+#scene > #ban {
+  position: fixed;
+  pointer-events: none;
+}
+#ban {
+  left: 30%;
+  top: auto;
+  bottom: 22px;
+  transform: translateX(-50%);
+  z-index: 20;
+  background: var(--card);
+  border-radius: 18px;
+  padding: 10px 20px;
+  font-size: 20px;
+  line-height: 1.35;
+  text-align: center;
+  width: max-content;
+  max-width: 94%;
+  box-shadow: 0 8px 26px #6b4a3c40;
+  animation: ban 0.5s both;
+}
+@keyframes ban {
+  from {
+    opacity: 0;
+    scale: 0.8;
+  }
+}
+@media (max-width: 860px) {
+  #scene > #ban {
+    top: 12px;
+    bottom: auto;
+    left: 50%;
+  }
+}
+#say {
+  position: relative;
+  z-index: 1;
+  background: var(--card);
+  border: 2px solid var(--rim);
+  border-radius: 18px;
+  padding: 6px 14px;
+  font-size: clamp(16px, 1.7vw, 20px);
+  line-height: 1.3;
+  text-align: center;
+  margin-bottom: 10px;
+  width: max-content;
+  max-width: min(300px, 64vw);
+  min-width: 80cqw;
+  justify-self: end;
+  scroll-margin-top: 14px;
+}
+#say::after {
+  content: "";
+  position: absolute;
+  right: calc(50cqw - 7px);
+  bottom: -10px;
+  width: 14px;
+  height: 14px;
+  background: inherit;
+  border: solid var(--rim);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+#sheep :is(.eh, .mh, .mw, .es) {
+  display: none;
+}
+#sheep.happy :is(.eh, .mh),
+#sheep.wow .mw,
+#sheep.sad .es {
+  display: inline;
+}
+#sheep.happy :is(.eo, .mo),
+#sheep.wow .mo {
+  display: none;
+}
+.eo {
+  transform-origin: 180px 165px;
+  animation: blink 4.2s infinite;
+}
+@keyframes blink {
+  0%,
+  94%,
+  100% {
+    transform: none;
+  }
+  97% {
+    transform: scaleY(0.08);
+  }
+}
+#look {
+  transition: transform 0.12s;
+}
+.ear {
+  transform-origin: 86px 158px;
+  animation: ear 3.4s ease-in-out infinite;
+}
+.ear.r {
+  transform-origin: 274px 158px;
+  animation-direction: reverse;
+}
+@keyframes ear {
+  50% {
+    transform: rotate(-7deg);
+  }
+}
+#head {
+  transform-origin: 180px 240px;
+}
+.sad #head {
+  animation: tilt 0.5s both;
+}
+@keyframes tilt {
+  to {
+    transform: rotate(-5deg);
+  }
+}
+#sheep.poke #bob {
+  animation: poke 0.55s;
+}
+@keyframes poke {
+  25% {
+    transform: scale(1.13, 0.84);
+  }
+  55% {
+    transform: scale(0.93, 1.09);
+  }
+  80% {
+    transform: scale(1.04, 0.97);
+  }
+}
+#bob {
+  animation: bob 3.2s ease-in-out infinite;
+  transform-origin: 180px 340px;
+}
+@keyframes bob {
+  50% {
+    transform: scale(1.015, 0.98);
+  }
+}
+#arm {
+  transform-origin: 248px 268px;
+}
+.stamping #arm {
+  animation: slam 0.8s 0.5s both;
+}
+@keyframes slam {
+  25% {
+    transform: rotate(-34deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+  75% {
+    transform: rotate(-30deg);
+  }
+}
+.happy #bob {
+  animation: hop 0.5s 3;
+}
+@keyframes hop {
+  50% {
+    transform: translateY(-22px);
+  }
+}
+
+#air i {
+  position: absolute;
+  top: -30px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fff;
+  animation: fall linear infinite;
+  pointer-events: none;
+}
+#air.pet i {
+  border-radius: 80% 0;
+  background: #ffabc2;
+  width: 15px;
+  height: 13px;
+}
+@keyframes fall {
+  to {
+    transform: translate(90px, 900px) rotate(540deg);
+  }
+}
+@media (max-width: 860px) {
+  #stage .in {
+    grid-template: "top" auto "scene" auto "panel" auto/minmax(0, 1fr);
+  }
+  #scene {
+    width: min(100%, 520px);
+    margin-top: 0;
+  }
+  #prog {
+    margin-bottom: 0;
+  }
+  .top {
+    gap: 6px;
+  }
+  .top p {
+    font-size: 16px;
+  }
+}

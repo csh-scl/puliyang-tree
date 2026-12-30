@@ -1,0 +1,115 @@
+/* 소원 목록, 소원 카드, 바닥글 */
+#wall {
+  padding-block: clamp(32px, 4vw, 56px);
+}
+#wall .hd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+#flt {
+  margin-bottom: 18px;
+}
+#flt button,
+#srt button {
+  font:
+    500 15px "Pretendard Variable",
+    Pretendard,
+    sans-serif;
+  min-height: 44px;
+  padding: 4px 14px;
+  background: var(--card);
+  color: var(--ink);
+}
+#wall button[aria-pressed="true"].f {
+  background: var(--ink);
+  color: var(--wall);
+}
+#ci {
+  display: block;
+  width: min(100%, 300px);
+  border-radius: 16px;
+  box-shadow: 0 6px 22px #6b4a3c40;
+}
+#net {
+  background: #fff3c9;
+  color: #40232a;
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin-bottom: 14px;
+}
+#notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 14px;
+}
+.n {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-top: 8px solid var(--c);
+}
+.n .last {
+  font-size: 15px;
+  flex: none;
+  background: var(--field);
+  border-radius: 12px 12px 12px 4px;
+  padding: 6px 12px;
+  justify-self: start;
+  align-self: start;
+}
+.n p.jua {
+  font-size: 19px;
+  line-height: 1.45;
+  flex: 1;
+}
+.n .meta {
+  align-items: center;
+  margin: 0;
+  font-size: 14px;
+}
+.n .ch {
+  width: 44px;
+  height: 44px;
+}
+.n button {
+  font:
+    700 15px "Pretendard Variable",
+    Pretendard,
+    sans-serif;
+  min-height: 44px;
+  padding: 4px 14px;
+  background: var(--field);
+  color: var(--ink);
+}
+.n button[aria-pressed="true"],
+#nk[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--wall);
+}
+footer {
+  background: #b23a45;
+  color: #fff;
+  padding-block: 28px;
+}
+footer .in {
+  display: grid;
+  gap: 6px;
+}
+footer a {
+  color: #fff;
+}
+#still {
+  justify-self: start;
+  margin-top: 8px;
+  min-height: 44px;
+  font-size: 16px;
+  background: #fff;
+  color: #8c2531;
+}

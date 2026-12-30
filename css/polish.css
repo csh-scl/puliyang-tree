@@ -1,0 +1,169 @@
+/* 마감 손질: 글꼴, 버튼, 카드, 모바일 배치 (다른 파일보다 뒤에 불러와야 합니다) */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: -0.012em;
+}
+h1,
+h2,
+h3,
+.jua,
+button,
+#sign text,
+#map text {
+  font-synthesis: none;
+  letter-spacing: 0;
+}
+#cnt,
+#warm,
+ol b,
+.n button,
+#flt button {
+  font-variant-numeric: tabular-nums;
+}
+.top > b {
+  justify-self: start;
+  font-size: 14px;
+  line-height: 1.3;
+  padding: 6px 13px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--card) 66%, transparent);
+  color: light-dark(#a82f3a, #ffc3c6);
+}
+.top > b {
+  margin-bottom: 4px;
+}
+.top p {
+  text-wrap: pretty;
+}
+button {
+  line-height: 1.2;
+  transition:
+    transform 0.12s,
+    box-shadow 0.12s,
+    filter 0.12s;
+}
+.row > button:not(.sub, .f),
+#own button,
+#inbox {
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--blue) 70%, #000);
+}
+.row > button.sub {
+  box-shadow:
+    inset 0 0 0 2px var(--line),
+    0 3px 0 var(--line);
+}
+:is(.row > button:not(.f), #own button, #inbox):active {
+  transform: translateY(3px);
+  box-shadow: inset 0 0 0 2px transparent;
+}
+.row > button.sub:active {
+  box-shadow: inset 0 0 0 2px var(--line);
+}
+#pre button,
+#flt button,
+#srt button,
+.n button,
+#ll button {
+  box-shadow: 0 2px 0 var(--line);
+}
+@media (hover: hover) {
+  .row > button:not(.f):hover,
+  #own button:hover {
+    filter: brightness(1.06);
+  }
+  :is(#pre, #flt, #srt, .n, #ll) button:hover {
+    filter: brightness(0.97);
+  }
+  .n {
+    transition:
+      transform 0.2s,
+      box-shadow 0.2s;
+  }
+  .n:hover {
+    transform: translateY(-3px);
+    box-shadow:
+      0 2px 0 var(--line),
+      0 14px 28px #6b4a3c1f;
+  }
+}
+.chips span {
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+}
+textarea,
+input[type="text"] {
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+:is(textarea, input[type="text"]):focus {
+  outline: 0;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--blue) 24%, transparent);
+}
+legend,
+label.t {
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+#panel {
+  box-shadow:
+    0 2px 0 var(--line),
+    0 16px 40px #6b4a3c1f;
+}
+.n {
+  border-top: 0;
+  padding-top: 20px;
+  background: linear-gradient(var(--c) 0 6px, var(--card) 6px);
+  box-shadow:
+    0 2px 0 var(--line),
+    0 8px 20px #6b4a3c0f;
+}
+.n p.jua,
+.big .q,
+#ft,
+footer p {
+  text-wrap: pretty;
+}
+#ll {
+  scrollbar-width: thin;
+}
+.fh p {
+  text-wrap: balance;
+}
+.fh p small {
+  display: inline-block;
+}
+footer {
+  font-size: 15px;
+  line-height: 1.7;
+  padding-bottom: max(28px, env(safe-area-inset-bottom));
+}
+footer a {
+  text-underline-offset: 3px;
+}
+@media (max-width: 600px) {
+  #notes {
+    gap: 12px;
+  }
+  #panel .row > button {
+    flex: 1 1 auto;
+  }
+  #wall .hd {
+    margin-bottom: 12px;
+  }
+  #flt {
+    gap: 8px;
+  }
+}
+@media (max-width: 480px) {
+  #cats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

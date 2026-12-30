@@ -1,0 +1,143 @@
+/* 포춘쿠키와 덕담 쪽지, 색종이 */
+#cookiev {
+  text-align: center;
+}
+#ck {
+  background: none;
+  padding: 0;
+  width: min(100%, 360px);
+  border-radius: 30px;
+  display: block;
+  margin: 0 auto 10px;
+}
+#ck svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+#ck.hit svg {
+  animation: hit 0.28s;
+}
+@keyframes hit {
+  30% {
+    transform: rotate(-6deg) scale(1.05);
+  }
+  70% {
+    transform: rotate(6deg);
+  }
+}
+#ck:not(.open):hover svg {
+  transform: scale(1.03);
+}
+#cr path {
+  fill: none;
+  stroke: #754524;
+  stroke-width: 5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  opacity: 0;
+}
+#ck[data-n="1"] .c1,
+#ck[data-n="2"] #cr path {
+  opacity: 1;
+}
+#ck .l,
+#ck .r {
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.3, 1.2);
+}
+#ck.open .l {
+  transform: translate(-34px, 12px) rotate(-14deg);
+}
+#ck.open .r {
+  transform: translate(34px, 12px) rotate(14deg);
+}
+#ck .l,
+#ck .r {
+  transform-origin: 150px 150px;
+}
+#ck.open #cr {
+  display: none;
+}
+.pips {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+.pips i {
+  width: 34px;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--line);
+}
+.pips i.on {
+  background: var(--red);
+}
+
+#luck {
+  display: grid;
+  gap: 18px;
+  outline: 0;
+}
+#slip {
+  background: #fef6db;
+  color: #40232a;
+  padding: 26px 24px;
+  text-align: center;
+  border-radius: 4px;
+  border-block: 8px solid #e25351;
+  animation: slip 0.5s both;
+}
+@keyframes slip {
+  from {
+    transform: scaleX(0.1);
+    opacity: 0;
+  }
+}
+#luck.gold #slip {
+  background: #fcdc6f;
+  border-color: #af7428;
+}
+#slip h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: #a82f3a;
+}
+#luck.gold h3 {
+  color: #5b3000;
+}
+#ft {
+  font-size: clamp(25px, 3.4vw, 33px);
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+#luck .row {
+  justify-content: center;
+}
+#conf {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+#conf i {
+  position: absolute;
+  left: 50%;
+  top: 38%;
+  width: 11px;
+  height: 17px;
+  opacity: 0;
+  animation: conf 1.5s ease-out;
+}
+@keyframes conf {
+  0% {
+    opacity: 1;
+    transform: none;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--x), var(--y)) rotate(var(--r));
+  }
+}
