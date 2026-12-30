@@ -33,10 +33,11 @@ const on = (t) => notes.filter((n) => n.tree === t),
   last = () => Math.max(0, ...notes.map((n) => n.tree)),
   full = (t) => on(t).length >= FULL || t < last(),
   growing = () => (full(last()) ? last() + 1 : last());
-// 새 나무가 아직 비어 있으면 막 다 핀 나무를 먼저 보여줍니다
+// 처음 들어오면 활짝 피고 풀리양이 웃는 나무 가운데 가장 최근 나무를 보여줍니다
 const home = () => {
   const g = growing();
-  return g && !on(g).length ? g - 1 : g;
+  for (let t = g - 1; t >= 0; t--) if (level(warm(t)) > 1) return t;
+  return Math.max(0, g - 1);
 };
 const warm = (t) => on(t).reduce((a, n) => a + n.msgs.length, 0),
   level = (n) => LV.filter((l) => n >= l[0]).length - 1,
@@ -306,7 +307,7 @@ function draw() {
   $("ors").innerHTML = L.map((n) => {
     const [x, y] = SPOTS[n.spot] || SPOTS[0];
     if (n.gone) return `<g transform="translate(${x} ${y + 30}) scale(2.2)"><use href="#flo"/></g>`;
-    return `<g class="or ${n.id === fresh ? "new" : ""} ${n.id === sel ? "sel" : ""}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${C(n.c).n} 소원, ${OR(n.o).n} 장식: ${esc(n.t)}. 덕담 ${n.msgs.length}개" transform="translate(${x} ${y})" style="--c:${C(n.c).c};--d:-${(n.spot % 7) * 0.5}s"><g><circle class="hit" cy="44" r="40" fill="transparent"/><path d="M0 0V20" stroke="#6e423e" stroke-width="3"/>${strips(n)}<g transform="translate(0 45) scale(.94)"><g class="bd" ${G}>${OR(n.o).s}</g></g>${mine(n.id) ? '<g transform="translate(0 6)"><rect x="-24" y="-11" width="48" height="23" rx="11" fill="#5a333a"/><text y="6" text-anchor="middle" font-size="16" font-family="Jua,sans-serif" fill="#fff">내 거</text></g>' : ""}</g></g>`;
+    return `<g class="or ${n.id === fresh ? "new" : ""} ${n.id === sel ? "sel" : ""}" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${C(n.c).n} 소원, ${OR(n.o).n} 장식: ${esc(n.t)}. 덕담 ${n.msgs.length}개" transform="translate(${x} ${y})" style="--c:${C(n.c).c};--d:-${(n.spot % 7) * 0.5}s"><g><circle class="hit" cy="44" r="40" fill="transparent"/><path d="M0 0V20" stroke="#6e423e" stroke-width="3"/>${strips(n)}<g transform="translate(0 45) scale(.94)"><g class="bd" ${G}>${OR(n.o).s}</g></g></g></g>`;
   }).join("");
   POP.forEach((e) => {
     if (!L.some((n) => n.id === e.dataset.id && !n.gone)) e.hidden = true;

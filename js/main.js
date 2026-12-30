@@ -38,6 +38,9 @@ $("bar").innerHTML =
 prop(cat);
 tint();
 store.watch(load);
+notes = EXAMPLES;
+no = home();
+draw();
 (async () => {
   try {
     notes = await store.list();
@@ -46,6 +49,7 @@ store.watch(load);
     $("net").hidden = false;
   }
   no = home();
+  lvTree = -1;
   draw();
   wall();
   inbox();

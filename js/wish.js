@@ -44,16 +44,24 @@ $("fm").addEventListener("submit", (e) => {
   cat = checked("cat");
   orn = checked("orn");
   if (no !== growing()) {
-    no = growing();
-    draw();
+    if (!flying)
+      fly(() => {
+        no = growing();
+        draw();
+        spot(`${nick(no) || "새 나무"}에 달아주양!`);
+      });
+    return;
   }
+  spot("어디에 달까양?");
+});
+function spot(w) {
   $("pv").style.setProperty("--c", C(cat).c);
   $("pv").innerHTML = `<g ${G}>${ORN[orn].s}</g>`;
   $("perr").textContent = "";
   mood();
-  say("어디에 달까양?");
+  say(w);
   show("place");
-});
+}
 const WHY = {
   taken: "방금 다른 분이 그 자리에 달았어요. 다른 자리를 골라주세요.",
   full: "그사이 나무가 다 피었어요! 새 나무에서 자리를 골라주세요.",
