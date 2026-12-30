@@ -6,7 +6,7 @@ create table if not exists public.wishes (
   id         uuid primary key default gen_random_uuid(),
   tree       int  not null check (tree between 0 and 9999),   -- 몇 호 나무 (0부터)
   spot       int  not null check (spot between 0 and 19),     -- 나무 위 자리
-  cat        text not null check (cat in ('town','bus','safe','care','web','doc')),
+  cat        text not null check (cat in ('town','bus','safe','care','web','doc')),   -- 동네, 교통, 안전, 복지, web은 문화, doc은 예전 분야
   orn        text not null check (orn in ('pouch','kite','bell','pom','star','mitt')),
   body       text not null check (char_length(body) <= 60),
   nick       text not null check (char_length(nick) <= 10),
