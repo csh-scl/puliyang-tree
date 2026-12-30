@@ -168,7 +168,7 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 #luck .row{justify-content:center}
 #conf{position:absolute;inset:0;pointer-events:none}#conf i{position:absolute;left:50%;top:38%;width:11px;height:17px;opacity:0;animation:conf 1.5s ease-out}@keyframes conf{0%{opacity:1;transform:none}70%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r))}}
 </style>
-<div id="cookiev" hidden><button type="button" id="ck" data-n="0" aria-label="포춘쿠키 두드리기"><svg viewBox="0 0 300 205" aria-hidden="true">
+<div id="cookiev" hidden><button type="button" class="bk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5L8 12L15 19"/></svg>돌아가기</button><button type="button" id="ck" data-n="0" aria-label="포춘쿠키 두드리기"><svg viewBox="0 0 300 205" aria-hidden="true">
 <defs><clipPath id="hl"><path d="M-20-20H158L144 28L162 58L140 88L156 116L146 220H-20Z"/></clipPath><clipPath id="hr"><path d="M320-20H158L144 28L162 58L140 88L156 116L146 220H320Z"/></clipPath>
 <g id="body"><path d="M24 118C20 46 84 14 150 14S280 46 276 118C274 164 240 172 218 146C198 122 170 112 150 136C130 112 102 122 82 146C60 172 26 164 24 118Z" fill="#cb8c46"/><path d="M28 104C32 44 88 18 148 18C206 18 258 42 270 92C240 62 196 74 150 122C112 88 70 92 44 134C32 130 27 120 28 104Z" fill="#efbc6f"/><path d="M48 82C62 48 98 32 136 30" stroke="#fde2ac" stroke-width="10" stroke-linecap="round" fill="none"/><path d="M150 134C138 98 148 56 176 24" stroke="#ac6f35" stroke-width="5" fill="none" stroke-linecap="round"/><g fill="#ac6f35"><circle cx="92" cy="72" r="3"/><circle cx="116" cy="92" r="3"/><circle cx="212" cy="64" r="3"/><circle cx="236" cy="88" r="3"/><circle cx="70" cy="106" r="3"/></g></g></defs>
 <ellipse cx="150" cy="188" rx="108" ry="10" fill="#40232a" opacity=".16"/>
@@ -178,7 +178,7 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 <p class="s" style="text-align:center"><span id="dex"></span></p>
 <div class="row"><button type="button" id="give1">나도 덕담 달기</button><button type="button" class="sub" id="again">하나 더 뽑기</button><button type="button" class="sub" id="copy">덕담 복사</button><button type="button" class="sub" id="mk" hidden>소원 카드 만들기</button><button type="button" class="sub fresh">내 소원 달기</button></div></div>
 <div id="card" class="big" tabindex="-1" hidden><img id="ci" alt=""><p class="s">그림을 길게 눌러도 저장할 수 있어요.</p><div class="row mid"><button type="button" id="cs">이미지 저장</button><button type="button" class="sub" id="cl">주소 복사</button><button type="button" class="sub" id="cb">돌아가기</button></div></div>
-<div id="note" class="big" tabindex="-1" hidden><svg class="ch" viewBox="-40 -40 80 80" id="ni" aria-hidden="true"></svg><span class="tag" id="nc"></span><p id="nt" class="jua q"></p><p class="s" id="nw"></p><div id="got" aria-label="받은 덕담"></div>
+<div id="note" class="big" tabindex="-1" hidden><button type="button" class="bk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5L8 12L15 19"/></svg>돌아가기</button><svg class="ch" viewBox="-40 -40 80 80" id="ni" aria-hidden="true"></svg><span class="tag" id="nc"></span><p id="nt" class="jua q"></p><p class="s" id="nw"></p><div id="got" aria-label="받은 덕담"></div>
 <div id="give"><b>이 소원에 덕담을 달아주세요</b><div id="pre"></div><form id="own" novalidate><input type="text" id="msg" maxlength="30" autocomplete="off" aria-label="덕담 직접 쓰기" placeholder="직접 쓰기 (30자)"><button>달기</button></form><p id="merr" role="alert" hidden style="color:light-dark(#b3121f,#ffb0ae)"></p></div>
 <p id="lt" class="s"></p><div class="row mid" id="done"><button type="button" id="mk2">소원 카드 만들기</button><button type="button" id="gift">풀리양의 선물 쿠키 열기</button><button type="button" id="more">다른 소원에도 달기</button><button type="button" class="sub fresh">내 소원 달기</button></div></div>
 <div id="bloom" class="big" tabindex="-1" hidden><h2 id="bt"></h2><p>열 개의 소원이 모두 모였어요. 덕담을 가장 많이 받은 소원이에요.</p><ol id="bl"></ol><div class="row mid"><button type="button" id="bn"></button><button type="button" class="sub" id="bx">숲에서 보기</button></div></div>
@@ -210,6 +210,17 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 #ci{display:block;width:min(100%,300px);border-radius:16px;box-shadow:0 6px 22px #6b4a3c40}#net{background:#fff3c9;color:#40232a;border-radius:12px;padding:10px 16px;margin-bottom:14px}#notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
 .n{background:var(--card);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;border-top:4px solid var(--c)}.meta,small,#cats label,::placeholder{letter-spacing:-.01em}.n .last,#got span{font:500 15px/1.5 var(--fr);letter-spacing:-.01em}.n .last{color:var(--mid);flex:none;background:var(--field);border-radius:12px 12px 12px 4px;padding:6px 12px;justify-self:start;align-self:start}.n p.jua{font-size:19px;line-height:1.45;flex:1}.n .meta{align-items:center;margin:0;font-size:14px;color:var(--soft)}.n .meta b{font-weight:500;color:var(--mid)}.n .ch{width:44px;height:44px}
 .n button{font:500 15px "Pretendard Variable",sans-serif;min-height:44px;padding:4px 14px;background:var(--field);color:var(--mid)}.n button[aria-pressed=true],#nk[aria-pressed=true]{background:var(--ink);color:var(--wall)}
+/* 덕담, 포춘쿠키 화면에서 돌아가기 */
+.bk {
+  position:absolute;top:10px;left:10px;z-index:3;
+  display:inline-flex;align-items:center;gap:3px;
+  min-height:44px;padding:4px 12px 4px 7px;
+  background:none;color:var(--mid);font-size:15px;font-weight:500;
+}
+.bk:hover {background:var(--field)}
+.bk svg {width:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#cookiev {padding-top:34px}
+#note {padding-top:18px}
 /* 소원나무 제목과 참여 화면 */
 .top h1, h2, .farewell {
   font-family:Jua,var(--fr);
@@ -493,8 +504,15 @@ POP.forEach(e=>e.onclick=()=>{if(!busy)open(e.dataset.id)});setInterval(breeze,c
 const kind=k=>CATS[k]?k:OLD[k]||'town';
 function fill(n){$('pre').innerHTML=CHEERS[kind(n.c)].map(t=>`<button type="button">${t}</button>`).join('');const my=mine(n.id),sent=me.sent[n.id];$('ni').style.setProperty('--c',C(n.c).c);$('ni').innerHTML=`<g ${G}>${OR(n.o).s}</g>`;$('nc').style.setProperty('--c',C(n.c).c);$('nc').textContent=C(n.c).n;$('nt').textContent=n.t;
  $('nw').textContent=`${n.w}${my?' (나)':''} · 받은 덕담 ${n.msgs.length}개`;$('got').innerHTML=n.msgs.slice(-3).map(m=>`<span>${esc(m.t)}</span>`).join('')||`<p>${my?'곧 덕담이 도착할 거예요.':'첫 덕담을 기다리고 있어요.'}</p>`;$('give').hidden=my||!!sent;$('done').hidden=!$('give').hidden;$('lt').hidden=$('done').hidden||gift||!$('lt').textContent;$('gift').hidden=!gift;$('mk2').hidden=!my;$('more').hidden=gift||!next();$('merr').hidden=true}
-function open(id){const n=notes.find(x=>x.id===id&&!x.gone);if(!n)return;if(n.tree!==no){no=n.tree;draw()}gift=false;sel=id;document.querySelectorAll('.or').forEach(o=>o.classList.toggle('sel',o.dataset.id===id));if(mine(id)){me.got[id]=n.msgs.length;keep();inbox()}
+let from='fm',jump='',wallAt='';
+function open(id){const n=notes.find(x=>x.id===id&&!x.gone);if(!n)return;if(view!=='note'||jump){from=view==='list'?'list':'fm';wallAt=jump}jump='';if(n.tree!==no){no=n.tree;draw()}gift=false;sel=id;document.querySelectorAll('.or').forEach(o=>o.classList.toggle('sel',o.dataset.id===id));if(mine(id)){me.got[id]=n.msgs.length;keep();inbox()}
  fill(n);mood();say(mine(id)?'네 소원이양!':me.sent[id]?'덕담 고맙양!':'덕담 한마디 해주양!');show('note')}
+// 돌아가기: 소원 목록에서 왔으면 그 카드로, 나무 목록에서 왔으면 목록으로, 아니면 소원 쓰기로
+function goBack(){if(busy||flying||view==='cookiev'&&taps>2)return;if(view==='cookiev'&&bloomed){bloom();return}
+ const w=view==='note'?wallAt:'';wallAt='';if(view==='note'&&from==='list'&&!w){visit();return}
+ mood();say('뭐가 바뀌면 좋겠양?');if(!w){show('fm');return}
+ still=true;show('fm');still=false;const b=[...document.querySelectorAll('[data-o]')].find(x=>x.dataset.o===w);go(b?b.closest('.n'):$('wall'),b?'center':'start');b?.focus({preventScroll:true})}
+document.querySelectorAll('.bk').forEach(b=>b.onclick=goBack);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(view==='note'||view==='cookiev'))goBack()});
 // 덕담을 적게 받은 소원부터 보여줍니다
 const next=()=>{const L=live().filter(n=>!mine(n.id)&&!me.sent[n.id]&&n.id!==sel);if(!L.length)return'';const h=L.some(n=>n.tree===no)?L.filter(n=>n.tree===no):L,m=Math.min(...h.map(n=>n.msgs.length));return pick(h.filter(n=>n.msgs.length===m)).id};
 async function cheer(t){const id=sel;if(!id||busy||me.sent[id])return;const m=t.length<2?'두 글자 이상 적어주세요.':check(t,'');if(m){$('merr').textContent=m;$('merr').hidden=false;return}
@@ -504,7 +522,7 @@ async function cheer(t){const id=sel;if(!id||busy||me.sent[id])return;const m=t.
 $('pre').onclick=e=>{const b=e.target.closest('button');if(b)cheer(b.textContent)};$('own').addEventListener('submit',e=>{e.preventDefault();cheer(tidy('msg'))});
 $('gift').onclick=()=>{gift=false;cat=pick(Object.keys(CATS));prop(cat);cookie(gold);gold=false};$('more').onclick=()=>open(next());$('inbox').onclick=()=>open($('inbox').dataset.id);
 $('ors').addEventListener('click',e=>{const o=e.target.closest('.or');if(o&&!busy)open(o.dataset.id)});key($('ors'),e=>open(e.target.closest('.or').dataset.id));
-$('notes').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const{o,d}=b.dataset;if(o){if(sky)leave(notes.find(n=>n.id===o).tree,o);else{go($('stage'),'start');open(o)}}else{try{await store.remove(d)}catch(x){b.textContent='지우지 못했어요';return}me.mine=me.mine.filter(x=>x!==d);keep();if(view==='bloom'||view==='note')show('fm');await load()}});
+$('notes').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const{o,d}=b.dataset;if(o){jump=o;if(sky)leave(notes.find(n=>n.id===o).tree,o);else{go($('stage'),'start');open(o)}}else{try{await store.remove(d)}catch(x){b.textContent='지우지 못했어요';return}me.mine=me.mine.filter(x=>x!==d);keep();if(view==='bloom'||view==='note')show('fm');await load()}});
 $('flt').onclick=e=>{const b=e.target.closest('[data-f]');if(b){flt=b.dataset.f;lim=12;wall();document.querySelector(`[data-f=${flt}]`).focus()}};
 $('srt').onclick=e=>{const b=e.target.closest('[data-s]');if(b){srt=b.dataset.s;lim=12;for(const x of $('srt').children)x.setAttribute('aria-pressed',x===b);wall()}};
 const hop=()=>{if(busy||flying)return;fly(()=>{no=growing();draw();now($('stage'));still=true;visit();still=false})};$('toN').onclick=hop;key($('toN'),hop);$('mw').onclick=()=>{lim+=12;wall()};
