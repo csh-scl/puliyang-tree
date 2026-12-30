@@ -10,12 +10,14 @@
 <meta property="og:image" content="https://csh-scl.github.io/puliyang-tree/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -20 40 40'%3E%3Cg fill='%23ffabc2' stroke='%236e423e' stroke-width='2'%3E%3Cellipse cy='-9' rx='7' ry='9'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(72)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(144)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(216)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='5' fill='%23fac641'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Jua&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
 <style>
 :root{color-scheme:light dark;--sky:light-dark(#9fdaf3,#20254f);--sky2:light-dark(#fff3dc,#5d4f8c);--snow:light-dark(#ffffff,#bfc4ea);--grass:light-dark(#abdf8a,#4f9470);--sun:light-dark(#ffdf85,#ffefc0);--wood:light-dark(#8d5a49,#523240);--card:light-dark(#ffffff,#2d2d56);--ink:light-dark(#40232a,#fff2f1);--soft:light-dark(#755760,#cbc1dc);--line:light-dark(#eeddd9,#4d4d7e);--blue:light-dark(#d2404e,#fba8a8);--on:light-dark(#ffffff,#3d1018);--field:light-dark(#fdf4f0,#3a3a68);--red:#ee5d66;--rim:light-dark(#6e423e,#14173a);--wall:light-dark(#fff0ea,#25264a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
 h1,h2,h3,.jua,button{font-family:Jua,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:400}
 h1,h2{line-height:1.1;margin:0;text-wrap:balance}h1{font-size:clamp(34px,4.6vw,52px)}h2{font-size:clamp(28px,4vw,40px)}p{margin:0}
 .in{max-width:1200px;margin:auto;padding-inline:max(4vw,16px)}
@@ -138,8 +140,8 @@ button:active{transform:translateY(2px)}:focus-visible{outline:3px solid #416bdb
 .chips span{display:grid;place-items:center;min-height:44px;padding:4px 11px;border-radius:12px;background:var(--field);font-weight:500;border:3px solid transparent}
 .chips input:checked+span{border-color:var(--c);background:color-mix(in srgb,var(--c) 26%,var(--card));font-weight:700}.chips input:focus-visible+span{outline:3px solid #416bdb;outline-offset:2px}
 #ornp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;--c:var(--now)}#ornp span{padding:3px 0 5px;font-size:13px;line-height:1.2;--b:var(--red)}#ornp input:checked+span{border-color:var(--red);background:var(--field)}.ch{width:100%;max-width:54px;height:54px;display:block}@media(max-width:480px){#ornp{grid-template-columns:repeat(3,minmax(0,1fr))}}
-textarea,input[type=text]{width:100%;font:inherit;color:inherit;background:var(--field);border:2px solid var(--line);border-radius:14px;padding:10px 14px}textarea{resize:none;height:72px;display:block}::placeholder{color:var(--soft);opacity:.85}
-#pre button{font:500 15px "IBM Plex Sans KR",sans-serif;min-height:44px;padding:4px 13px;background:var(--field);color:var(--ink)}#pre{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}#own{display:flex;gap:8px;width:100%}#own input{flex:1}#own button{flex:none}#got{display:grid;gap:6px;width:100%}#got span{background:var(--field);border-radius:14px 14px 14px 4px;padding:6px 14px;justify-self:start;text-align:start}#got span:nth-child(even){justify-self:end;border-radius:14px 14px 4px 14px}#give{display:grid;gap:10px;width:100%}#err{color:light-dark(#b3121f,#ffb0ae);font-weight:500}.meta{display:flex;justify-content:space-between;gap:12px;margin-top:6px}
+textarea,input[type=text]{width:100%;font:inherit;color:inherit;background:var(--field);border:2px solid var(--line);border-radius:14px;padding:10px 14px}textarea{resize:none;min-height:76px;field-sizing:content;overflow:hidden;display:block}::placeholder{color:var(--soft);opacity:.85}
+#pre button{font:500 15px "Pretendard Variable",sans-serif;min-height:44px;padding:4px 13px;background:var(--field);color:var(--ink)}#pre{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}#own{display:flex;gap:8px;width:100%}#own input{flex:1}#own button{flex:none}#got{display:grid;gap:6px;width:100%}#got span{background:var(--field);border-radius:14px 14px 14px 4px;padding:6px 14px;justify-self:start;text-align:start}#got span:nth-child(even){justify-self:end;border-radius:14px 14px 4px 14px}#give{display:grid;gap:10px;width:100%}#err{color:light-dark(#b3121f,#ffb0ae);font-weight:500}.meta{display:flex;justify-content:space-between;gap:12px;margin-top:6px}
 .big{display:grid;gap:14px;justify-items:center;text-align:center;outline:0}.big .ch{max-width:none;width:120px;height:120px}#note{gap:11px}#note>.ch{width:84px;height:84px}.big .q{font-size:clamp(23px,2.6vw,29px);line-height:1.4}.tag{border-radius:9px;padding:2px 12px;background:color-mix(in srgb,var(--c) 28%,var(--card));font-weight:700}
 ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;width:100%}ol li{display:flex;gap:10px;align-items:center;background:var(--field);border-radius:12px;padding:6px 12px 6px 6px}#bl .ch{width:44px;height:44px;flex:none}ol b{margin-inline-start:auto;flex:none;font-size:14px}
 </style>
@@ -186,7 +188,7 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 </div>
 
 <style>
-#list{display:grid;gap:12px;outline:0}#list h2{font-size:28px}#ll{max-height:322px;overflow-y:auto;gap:7px}#ll li{padding:0;background:none}#ll button{display:flex;gap:10px;align-items:center;width:100%;font:500 16px/1.4 "IBM Plex Sans KR",sans-serif;text-align:start;background:var(--field);color:var(--ink);padding:5px 14px 5px 6px;border-radius:12px}#ll .ch{width:40px;height:40px;flex:none}#ll b{margin-inline-start:auto;flex:none;font-size:14px}
+#list{display:grid;gap:12px;outline:0}#list h2{font-size:28px}#ll{max-height:322px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;gap:7px}#ll li{padding:0;background:none}#ll button{display:flex;gap:10px;align-items:center;width:100%;font:500 16px/1.4 "Pretendard Variable",sans-serif;text-align:start;background:var(--field);color:var(--ink);padding:5px 14px 5px 6px;border-radius:12px}#ll .ch{width:40px;height:40px;flex:none}#ll b{margin-inline-start:auto;flex:none;font-size:14px}
 #stage .in.away{position:absolute;inset:0 0 auto;visibility:hidden;pointer-events:none}#stage .in{transition:transform .6s ease-in}#stage .in.up{transform:scale(.5) translateY(30%)}#stage .in.down{animation:down .7s ease-out}@keyframes down{from{transform:scale(1.3)}}
 #wood{position:relative;outline:0;--lg:light-dark(#b7e19a,#3b7166);--ld:light-dark(#a3d585,#336358);--pt:light-dark(#f8e7c0,#8d88ad);--pe:light-dark(#e4cb95,#6b668f);--pd:light-dark(#a4def4,#4c69ad)}
 .fh{padding-block:clamp(22px,4vw,40px) 10px;display:grid;gap:8px;justify-items:center;text-align:center;position:relative;z-index:2}.fh h2{font-size:clamp(34px,4.6vw,52px)}.fh p{padding-inline:16px;font-size:18px;font-weight:500}.fh p b{font:400 24px Jua,sans-serif;color:light-dark(#b23a45,#ffc3c6)}.fh .sub{background:var(--card);box-shadow:none}
@@ -204,10 +206,10 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 
 <style>
 #wall{padding-block:clamp(32px,4vw,56px)}#wall .hd{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:16px}
-#flt{margin-bottom:18px}#flt button,#srt button{font:500 15px "IBM Plex Sans KR",sans-serif;min-height:44px;padding:4px 14px;background:var(--card);color:var(--ink)}#wall button[aria-pressed=true].f{background:var(--ink);color:var(--wall)}
+#flt{margin-bottom:18px}#flt button,#srt button{font:500 15px "Pretendard Variable",sans-serif;min-height:44px;padding:4px 14px;background:var(--card);color:var(--ink)}#wall button[aria-pressed=true].f{background:var(--ink);color:var(--wall)}
 #ci{display:block;width:min(100%,300px);border-radius:16px;box-shadow:0 6px 22px #6b4a3c40}#net{background:#fff3c9;color:#40232a;border-radius:12px;padding:10px 16px;margin-bottom:14px}#notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
 .n{background:var(--card);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;border-top:8px solid var(--c)}.n .last{font-size:15px;flex:none;background:var(--field);border-radius:12px 12px 12px 4px;padding:6px 12px;justify-self:start;align-self:start}.n p.jua{font-size:19px;line-height:1.45;flex:1}.n .meta{align-items:center;margin:0;font-size:14px}.n .ch{width:44px;height:44px}
-.n button{font:700 15px "IBM Plex Sans KR",sans-serif;min-height:44px;padding:4px 14px;background:var(--field);color:var(--ink)}.n button[aria-pressed=true],#nk[aria-pressed=true]{background:var(--ink);color:var(--wall)}
+.n button{font:700 15px "Pretendard Variable",sans-serif;min-height:44px;padding:4px 14px;background:var(--field);color:var(--ink)}.n button[aria-pressed=true],#nk[aria-pressed=true]{background:var(--ink);color:var(--wall)}
 footer{background:#b23a45;color:#fff;padding-block:28px}footer .in{display:grid;gap:6px}footer a{color:#fff}#still{justify-self:start;margin-top:8px;min-height:44px;font-size:16px;background:#fff;color:#8c2531}
 </style>
 <section id="wall"><div class="in">
@@ -313,7 +315,7 @@ const LV=[[0,'꽁꽁','','에취, 덕담이 필요하양…',''],[3,'빼꼼','�
 const SPOTS=[[275,388],[663,262],[357,95],[55,282],[458,294],[249,235],[599,189],[141,224],[391,369],[441,121],[229,320],[337,270],[82,391],[423,209],[142,315],[585,303],[511,223],[237,148],[147,459],[657,350]];
 const FACE='<g fill="#6e423e" stroke="none"><circle cx="-7" cy="0" r="3"/><circle cx="7" cy="0" r="3"/></g><path d="M-4 6q4 4 8 0" fill="none" stroke-width="3"/>';
 const ORN={
-pouch:{n:'복주머니',s:'<path d="M-13-12C-35 4-33 31 0 31S35 4 13-12Z" fill="var(--c)"/><path d="M-14-12L-22-27L-8-22L0-30L8-22L22-27L14-12Z" fill="var(--c)"/><path d="M-15-12H15" stroke="#fce28b" stroke-width="7"/><path d="M-22 12q3 9 11 12" fill="none" stroke="#fff" stroke-opacity=".6"/><text y="18" text-anchor="middle" font-size="25" font-family="Jua,sans-serif" fill="#fff">복</text>'},
+pouch:{n:'복주머니',s:'<path d="M-13-12C-35 4-33 31 0 31S35 4 13-12Z" fill="var(--c)"/><path d="M-14-12L-22-27L-8-22L0-30L8-22L22-27L14-12Z" fill="var(--c)"/><path d="M-15-12H15" stroke="#fce28b" stroke-width="7"/><path d="M-22 12q3 9 11 12" fill="none" stroke="#fff" stroke-opacity=".6"/><text y="18" text-anchor="middle" font-size="25" font-weight="700" stroke="none" font-family="Jua,sans-serif" fill="#fff">복</text>'},
 kite:{n:'방패연',s:'<path d="M-24-30H24V30H-24Z" fill="#fff"/><path d="M-24-30H24V-14H-24ZM-24 30V14L-6 30ZM24 30V14L6 30Z" fill="var(--c)"/><path d="M-24-14L24 30M24-14L-24 30" stroke-width="2.500" opacity=".5"/><circle cy="7" r="10" fill="#fce28b"/>'},
 bell:{n:'방울',s:'<path d="M-3-22C-12-38-28-34-25-23C-23-16-11-17-3-20ZM3-22C12-38 28-34 25-23C23-16 11-17 3-20Z" fill="#ffe08a"/><circle cy="6" r="25" fill="var(--c)"/><path d="M18-11A25 25 0 0 1-12 28A29 29 0 0 0 18-11Z" fill="#40232a" fill-opacity=".13" stroke="none"/><path d="M-24.500 2Q0 11 24.500 2L24.300 10Q0 19-24.300 10Z" fill="#ffe08a" stroke-width="2.800"/><circle cy="19.500" r="4.200" fill="#6e423e" stroke="none"/><path d="M0 20V30" stroke-width="4"/><path d="M-16-3q3-9 11-11" fill="none" stroke="#fff" stroke-opacity=".8"/><circle cy="-21" r="5.500" fill="#fff3c9"/>'},
 pom:{n:'털방울',s:'<path d="M0 -25A9 9 0 0 1 15 -20A9 9 0 0 1 24 -8A9 9 0 0 1 24 8A9 9 0 0 1 15 20A9 9 0 0 1 0 25A9 9 0 0 1 -15 20A9 9 0 0 1 -24 8A9 9 0 0 1 -24 -8A9 9 0 0 1 -15 -20A9 9 0 0 1 0 -25Z" fill="var(--c)"/><path d="M-14-12q6-8 14-6M2 14q8 2 13-6" fill="none" stroke="#fff" stroke-opacity=".6"/><g transform="translate(0 -1)">'+FACE+'</g>'},
@@ -345,7 +347,9 @@ function settle(v){if(still)return;if(v==='list'){go($('stage'),'start');return}
 
 $('cats').innerHTML=Object.entries(CATS).map(([k,c],i)=>`<label style="--c:${c.c}"><input type="radio" name="cat" id="cat-${k}" value="${k}"${i?'':' checked'}><span>${c.n}</span></label>`).join('');
 $('ornp').innerHTML=Object.entries(ORN).map(([k,o],i)=>`<label><input type="radio" name="orn" id="orn-${k}" value="${k}"${i?'':' checked'}><span><svg class="ch" viewBox="-40 -40 80 80" aria-hidden="true"><g ${G}>${o.s}</g></svg>${o.n}</span></label>`).join('');
-const tint=()=>{$('ornp').style.setProperty('--now',C(cat).c);$('line').placeholder='편하게 적어주세요. 예) '+HINT[cat]};
+const tint=()=>{$('ornp').style.setProperty('--now',C(cat).c);$('line').placeholder='편하게 적어주세요. 예) '+HINT[cat];fit()};
+// 글이 길어지면 스크롤 막대 대신 칸이 늘어납니다
+function fit(){if(CSS.supports('field-sizing','content'))return;const e=$('line');e.style.height='auto';e.style.height=e.scrollHeight+4+'px'}
 
 // 나무 색: 눈 덮인 하양 → 발그레한 하양 → 연분홍 → 분홍 꽃. 해가 뜬 왼쪽부터 부드럽게 번져 갑니다
 const WIN=[[236,246,252],[250,253,255],[222,237,247]],BLUSH=[[255,240,243],[255,248,249],[253,231,237]];
@@ -394,7 +398,7 @@ async function load(quiet){const old=seen;try{notes=await store.list();$('net').
 
 $('cats').addEventListener('change',e=>{cat=e.target.value;prop(cat);tint();mood();say({town:'우리 동네, 어떻게 바뀌면 좋겠양?',bus:'가는 길이 편해지면 좋겠양!',safe:'모두 안전하면 좋겠양!',care:'함께 챙기면 좋겠양!',web:'클릭 한 번이면 좋겠양!',doc:'간단해지면 좋겠양!'}[cat])});
 $('ornp').addEventListener('change',e=>{orn=e.target.value;mood();say(ORN[orn].n+', 예쁘양!')});
-$('line').addEventListener('input',()=>{$('cnt').textContent=$('line').value.length+'/60';$('err').hidden=true});
+$('line').addEventListener('input',()=>{$('cnt').textContent=$('line').value.length+'/60';$('err').hidden=true;fit()});
 function check(t,w){const s=t+' '+w;
  if(/\d{6}\s*-?\s*[1-8]\d{6}|0\d{1,2}[\s.-]?\d{3,4}[\s.-]?\d{4}|\S+@\S+\.\S+/.test(s))return'전화번호, 주민등록번호, 이메일 같은 개인정보는 빼고 적어주세요.';
  if(/시발|씨발|병신|개새|좆|지랄|ㅅㅂ|ㅂㅅ/.test(s.replace(/\s/g,'')))return'고운 말로 바꿔 적어주세요.'}
@@ -406,7 +410,7 @@ function spot(w){
 const WHY={taken:'방금 다른 분이 그 자리에 달았어요. 다른 자리를 골라주세요.',full:'그사이 나무가 다 피었어요! 새 나무에서 자리를 골라주세요.',busy:'지금 소원이 한꺼번에 몰리고 있어요. 1분 뒤 다시 달아주세요.',private:'개인정보로 보이는 내용이 있어요. 글을 고쳐주세요.',rude:'고운 말로 바꿔 적어주세요.'};
 async function hang(i){if(view!=='place'||busy)return;busy=true;const n={id:'m'+Date.now(),tree:no,spot:i,c:cat,o:orn,t:tidy('line'),w:tidy('nick')||'익명의 양',at:Date.now()};
  try{n.id=await store.add(n)||n.id}catch(e){await load();if(e.message==='full'){no=growing();draw()}$('perr').textContent=WHY[e.message]||'장식을 달지 못했어요. 인터넷 연결을 확인하고 다시 눌러주세요.';busy=false;return}
- me.mine.push(n.id);keep();fresh=n.id;$('line').value=$('nick').value='';$('cnt').textContent='0/60';$('scene').classList.remove('placing');mood('stamping');say('소원 달았양! 꼭 이뤄지양!');const up=await load();fresh='';bloomed=full(no);const c=on(no).length;if(!up&&c===FULL-3)banner('나무 위에 누가 숨어 있어요. 찾아보세요!');if(c===FULL)banner('다행이가 축하하러 왔어요!');await wait(calm?700:1800);busy=false;if(view==='place')cookie()}
+ me.mine.push(n.id);keep();fresh=n.id;$('line').value=$('nick').value='';fit();$('cnt').textContent='0/60';$('scene').classList.remove('placing');mood('stamping');say('소원 달았양! 꼭 이뤄지양!');const up=await load();fresh='';bloomed=full(no);const c=on(no).length;if(!up&&c===FULL-3)banner('나무 위에 누가 숨어 있어요. 찾아보세요!');if(c===FULL)banner('다행이가 축하하러 왔어요!');await wait(calm?700:1800);busy=false;if(view==='place')cookie()}
 $('spots').addEventListener('click',e=>{const s=e.target.closest('.sp');if(s)hang(+s.dataset.i)});$('auto').onclick=()=>{const s=pick([...document.querySelectorAll('.sp')]);if(s)hang(+s.dataset.i)};$('back').onclick=()=>show('fm');
 const key=(el,f)=>el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f(e)}});key($('spots'),e=>hang(+e.target.closest('.sp').dataset.i));
 
@@ -459,12 +463,12 @@ const lastWish=()=>[...live()].filter(n=>mine(n.id)).sort((a,b)=>b.at-a.at)[0];
 const pic=(svg,w,h)=>new Promise((ok,no)=>{const i=new Image;i.onload=()=>ok(i);i.onerror=no;i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="${svg[0]}">${svg[1]}</svg>`)});
 const FLO=$('flo').outerHTML.replace(' id="flo"',''),plain=h=>h.replace(/var\(--wd\)/g,'#f3dfd6').replace(/var\(--w\)/g,'#fffdf8').replace(/ (class|style)="[^"]*"/g,'').replace(/<use href="#flo"([^>]*)>(<\/use>)?/g,(_,a)=>`<g${a.replace(/\/$/,'')}>${FLO}</g>`);
 async function makeCard(n){const S=1080,c=document.createElement('canvas');c.width=c.height=S;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,0,S);g.addColorStop(0,'#9fdaf3');g.addColorStop(1,'#fff3dc');x.fillStyle=g;x.fillRect(0,0,S,S);
- try{await Promise.all([document.fonts.load('64px Jua','소원나무'),document.fonts.load('700 34px "IBM Plex Sans KR"','행정')])}catch(e){}
+ try{await Promise.all([document.fonts.load('64px Jua','풀리양의 소원나무'+n.t),document.fonts.load('700 34px "Pretendard Variable"','「내가 바꾸고 싶은 행정 불편 한 줄」2027 새해 소원 ·'+n.w+tn(n.tree))])}catch(e){}
  const blob=(X,Y,R,col)=>{x.fillStyle=col;x.beginPath();for(let i=0;i<9;i++){const a=i*6.283/9;x.moveTo(X,Y);x.arc(X+R*.62*Math.cos(a),Y+R*.62*Math.sin(a),R*.46,0,7)}x.arc(X,Y,R*.8,0,7);x.fill()};
  [[40,60,190,'#ffc1d1'],[250,-10,150,'#ffabc2'],[1050,70,200,'#ffabc2'],[850,-20,150,'#ffd9e2']].forEach(a=>blob(...a));x.fillStyle='#abdf8a';x.beginPath();x.ellipse(540,1120,900,270,0,0,7);x.fill();
  const de=`<defs>${$('cb').outerHTML}${$('ch').outerHTML}${$('kn').outerHTML}</defs>`,sheep=await pic(['0 -8 360 368',de+plain(mini(2))],520,532),orn=await pic(['-44 -44 88 88',`<g ${G}>${OR(n.o).s.replace(/var\(--c\)/g,C(n.c).c)}</g>`],300,300),flo=await pic(['-20 -20 40 40',FLO],120,120);
  x.shadowColor='#6b4a3c33';x.shadowBlur=40;x.shadowOffsetY=12;x.fillStyle='#fff';x.beginPath();x.roundRect(90,215,900,440,48);x.fill();x.shadowColor='transparent';
- const F=(z,w)=>x.font=w?`${w} ${z}px "IBM Plex Sans KR","Malgun Gothic",sans-serif`:`${z}px Jua,"Malgun Gothic",sans-serif`;x.textAlign='center';x.fillStyle='#40232a';F(34,700);x.fillText('「내가 바꾸고 싶은 행정 불편 한 줄」',540,96);F(66);x.fillText('풀리양의 소원나무',540,172);
+ const F=(z,w)=>x.font=w?`${w} ${z}px "Pretendard Variable","Malgun Gothic",sans-serif`:`${z}px Jua,"Malgun Gothic",sans-serif`;x.textAlign='center';x.fillStyle='#40232a';F(34,700);x.fillText('「내가 바꾸고 싶은 행정 불편 한 줄」',540,96);F(66);x.fillText('풀리양의 소원나무',540,172);
  let z=64,L;for(;;z-=4){F(z);L=[''];for(const w of n.t.split(' ')){const t=L.at(-1)?L.at(-1)+' '+w:w;if(x.measureText(t).width>770&&L.at(-1))L.push(w);else L[L.length-1]=t}if(L.some(t=>x.measureText(t).width>800)&&z>30)continue;if(L.length*z*1.35<=240||z<=30)break}
  L.forEach((t,i)=>x.fillText(t,540,450+(i-(L.length-1)/2)*z*1.35+z*.1));F(32,500);x.fillStyle='#755760';x.fillText(`${n.w} · ${tn(n.tree)}`,540,612);
  x.drawImage(orn,455,190,170,170);x.drawImage(sheep,335,628,388,397);[[150,760,90],[890,740,110],[800,880,70],[230,900,64]].forEach(([a,b,w])=>x.drawImage(flo,a,b,w,w));F(34,700);x.fillStyle='#40232a';x.fillText('2027 새해 소원',540,1062);
@@ -525,6 +529,5 @@ $('how').textContent=LIVE?'‘예시’가 붙은 글은 처음 오신 분들을
 const stillUI=()=>{$('still').textContent=calm?'움직임 다시 켜기':'움직임 멈추기';$('still').setAttribute('aria-pressed',calm)};stillUI();$('still').onclick=()=>{calm=!calm;if(palV==='peek'){stopPals();calm?peekUp():peekDown()}write('puliyang-still',calm?1:0);document.documentElement.classList.toggle('still',calm);stillUI()};
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
