@@ -7,10 +7,11 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="풀리양의 소원나무">
 <meta property="og:description" content="내가 바꾸고 싶은 행정 불편 한 줄, 나무에 걸어주세요.">
-<meta property="og:image" content="https://csh-scl.github.io/puliyang-tree/og.png?v=2">
+<meta property="og:image" content="https://csh-scl.github.io/puliyang-tree/og.png?v=3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -20 40 40'%3E%3Cg fill='%23ffabc2' stroke='%236e423e' stroke-width='2'%3E%3Cellipse cy='-9' rx='7' ry='9'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(72)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(144)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(216)'/%3E%3Cellipse cy='-9' rx='7' ry='9' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='5' fill='%23fac641'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{--fr:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color-scheme:light dark;--sky:light-dark(#9fdaf3,#20254f);--sky2:light-dark(#fff3dc,#5d4f8c);--snow:light-dark(#ffffff,#bfc4ea);--grass:light-dark(#abdf8a,#4f9470);--sun:light-dark(#ffdf85,#ffefc0);--wood:light-dark(#8d5a49,#523240);--card:light-dark(#ffffff,#2d2d56);--ink:light-dark(#40232a,#fff2f1);--mid:light-dark(#5c4147,#e4d9e8);--soft:light-dark(#7d6068,#cbc1dc);--line:light-dark(#eeddd9,#4d4d7e);--blue:light-dark(#d2404e,#fba8a8);--on:light-dark(#ffffff,#3d1018);--field:light-dark(#fdf4f0,#3a3a68);--red:#ee5d66;--rim:light-dark(#6e423e,#14173a);--wall:light-dark(#fff0ea,#25264a)}
@@ -137,7 +138,7 @@ button:active{transform:translateY(2px)}:focus-visible{outline:3px solid #416bdb
 #panel>*{width:100%}#fm{display:grid;gap:13px}.nk{display:flex;gap:14px;align-items:center}.nk label.t{margin:0;flex:none}fieldset{border:0;padding:0;margin:0}legend,label.t{font-weight:600;padding:0;margin-bottom:7px;display:block}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{position:relative;cursor:pointer}.chips input{position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:pointer}
 .chips span{display:grid;place-items:center;min-height:44px;padding:4px 11px;border-radius:12px;background:var(--field);color:var(--mid);font-weight:500;border:3px solid transparent}
-#cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}#cats span{padding-inline:2px}#cd{margin-top:7px}#cnt{flex:none}.chips input:checked+span{border-color:var(--c);background:color-mix(in srgb,var(--c) 26%,var(--card));font-weight:600;color:var(--ink)}.chips input:focus-visible+span{outline:3px solid #416bdb;outline-offset:2px}
+#cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}#cats span{padding-inline:2px}#cd{margin-top:7px}#say,#warm{font-family:Jua,var(--fr);font-weight:400;letter-spacing:0}#cnt{flex:none}.chips input:checked+span{border-color:var(--c);background:color-mix(in srgb,var(--c) 26%,var(--card));font-weight:600;color:var(--ink)}.chips input:focus-visible+span{outline:3px solid #416bdb;outline-offset:2px}
 #ornp{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;--c:var(--now)}#ornp span{padding:3px 0 5px;font-size:13px;line-height:1.2;--b:var(--red)}#ornp input:checked+span{border-color:var(--red);background:var(--field)}.ch{width:100%;max-width:54px;height:54px;display:block}@media(max-width:480px){#ornp{grid-template-columns:repeat(3,minmax(0,1fr))}}
 textarea,input[type=text]{width:100%;font:inherit;color:inherit;background:var(--field);border:2px solid var(--line);border-radius:14px;padding:10px 14px}textarea{resize:none;min-height:76px;field-sizing:content;overflow:hidden;display:block}::placeholder{color:var(--soft);opacity:.85}
 #pre button{font:500 15px "Pretendard Variable",sans-serif;min-height:44px;padding:4px 13px;background:var(--field);color:var(--ink)}#pre{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}#own{display:flex;gap:8px;width:100%}#own input{flex:1}#own button{flex:none}#got{display:grid;gap:6px;width:100%}#got span{background:var(--field);border-radius:14px 14px 14px 4px;padding:6px 14px;justify-self:start;text-align:start}#got span:nth-child(even){justify-self:end;border-radius:14px 14px 4px 14px}#give{display:grid;gap:10px;width:100%}#err{color:light-dark(#b3121f,#ffb0ae);font-weight:500}.meta{display:flex;justify-content:space-between;gap:12px;margin-top:6px}
@@ -147,7 +148,7 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 <div id="panel">
 <form id="fm" novalidate>
 <fieldset><legend>새해엔 무엇이 바뀌면 좋을까요?</legend><div class="chips" id="cats"></div><p class="s" id="cd" aria-live="polite"></p></fieldset>
-<div><label class="t" for="line">내가 바꾸고 싶은 행정 불편 한 줄</label><textarea id="line" maxlength="60" placeholder="편하게 적어주세요. 예) 재활용 버리는 날, 문자로 알려주세요"></textarea><div class="meta"><small>이름, 전화번호 같은 개인정보는 적지 마세요.</small><small id="cnt">0/60</small></div></div>
+<div><label class="t" for="line">내가 바꾸고 싶은 행정 불편 한 줄</label><textarea id="line" maxlength="60" placeholder="예) 재활용 버리는 날, 문자로 알려주세요"></textarea><div class="meta"><small>이름, 전화번호 같은 개인정보는 적지 마세요.</small><small id="cnt">0/60</small></div></div>
 <fieldset><legend>어떤 장식으로 달까요?</legend><div class="chips" id="ornp"></div></fieldset>
 <div class="nk"><label class="t" for="nick">별명 (선택)</label><input type="text" id="nick" maxlength="10" autocomplete="off" placeholder="익명의 양"></div>
 <p id="err" role="alert" hidden></p>
@@ -345,7 +346,7 @@ function settle(v){if(still)return;if(v==='list'){go($('stage'),'start');return}
 
 $('cats').innerHTML=Object.entries(CATS).map(([k,c],i)=>`<label style="--c:${c.c}"><input type="radio" name="cat" id="cat-${k}" value="${k}"${i?'':' checked'}><span>${c.n}</span></label>`).join('');
 $('ornp').innerHTML=Object.entries(ORN).map(([k,o],i)=>`<label><input type="radio" name="orn" id="orn-${k}" value="${k}"${i?'':' checked'}><span><svg class="ch" viewBox="-40 -40 80 80" aria-hidden="true"><g ${G}>${o.s}</g></svg>${o.n}</span></label>`).join('');
-const tint=()=>{$('ornp').style.setProperty('--now',C(cat).c);$('cd').textContent=C(cat).d;$('line').placeholder='편하게 적어주세요. 예) '+HINT[cat];fit()};
+const tint=()=>{$('ornp').style.setProperty('--now',C(cat).c);$('cd').textContent=C(cat).d;$('line').placeholder='예) '+HINT[cat];fit()};
 // 글이 길어지면 스크롤 막대 대신 칸이 늘어납니다
 function fit(){if(CSS.supports('field-sizing','content'))return;const e=$('line');e.style.height='auto';e.style.height=e.scrollHeight+4+'px'}
 
