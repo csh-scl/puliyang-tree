@@ -229,7 +229,7 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 <g class="l"><use href="#body" clip-path="url(#hl)"/></g><g class="r"><use href="#body" clip-path="url(#hr)"/></g>
 <g id="cr"><path class="c1" d="M158 14L144 40L162 62M144 40L122 48"/><path class="c2" d="M162 62L140 90L156 116L149 134M140 90L112 84M156 116L182 108"/></g></svg></button><h2 id="ckt" style="font-size:26px">톡, 톡, 톡! 세 번 두드리세요</h2><div class="pips" aria-hidden="true"><i></i><i></i><i></i></div></div>
 <div id="thanks" class="big" tabindex="-1" hidden>
- <button type="button" id="thanksHome" class="fresh" aria-label="홈으로 돌아가기" title="홈으로 돌아가기">
+ <button type="button" id="thanksHome" class="fresh" aria-label="홈으로 돌아가기" title="홈으로 돌아가기" hidden>
   <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
    <path fill="#fffaf0" d="M4 10 12 3l8 7v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/>
    <path fill="#ffacb4" d="M2 10 12 2l10 8-2 2-8-6.4L4 12Z"/>
@@ -249,7 +249,7 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
  <p id="rewardTip"></p>
  <div class="rewardActions">
   <button type="button" id="unwrap"></button>
-  <button type="button" id="encourage" class="sub">다른 소원 응원하기</button>
+  <button type="button" id="encourage" class="sub"></button>
  </div>
 </div>
 <div id="luck" tabindex="-1" hidden><div id="slip"><h3 id="fk"></h3><p id="ft" class="jua"></p><p id="fi"></p></div>
@@ -822,6 +822,7 @@ function updateStats(){
 function wall(){
  updateStats();
  updatePending();
+ if(view==='thanks')updateThanksActions();
  for(const button of $('srt').children)button.setAttribute('aria-pressed',button.dataset.s===srt);
  $('flt').innerHTML=[['all','전체'],...Object.entries(CATS).map(([k,c])=>[k,c.n])].map(([k,n])=>`<button type="button" class="f" data-f="${k}" aria-pressed="${k===flt}">${n} <i>${live().filter(x=>k==='all'||C(x.c)===CATS[k]).length}</i></button>`).join('');
  const L=live().filter(n=>flt==='all'||C(n.c)===CATS[flt]).sort((a,b)=>srt==='like'?b.msgs.length-a.msgs.length:b.at-a.at);$('mw').hidden=L.length<=lim;$('mw').textContent=`소원 ${L.length-lim}개 더 보기`;
@@ -893,6 +894,18 @@ function nextCookie(){
  else if(canCheer())visitWishes();
  else $('line').focus()
 }
+function updateThanksActions(){
+ const hasWish=live().some(n=>mine(n.id));
+ const button=$('encourage');
+ $('thanksHome').hidden=!hasWish;
+ if(hasWish){
+  button.textContent=canCheer()?'다른 소원 응원하기':'소원 목록 보기';
+  button.onclick=visitWishes
+ }else{
+  button.textContent='소원 걸러 가기';
+  button.onclick=showWishForm
+ }
+}
 function showThanks(n,t){
  // 열 번째 소원의 쿠키를 건너뛰고 덕담을 달았다면 이전 나무의 완성 화면은 넘깁니다.
  bloomed=false;
@@ -903,7 +916,7 @@ function showThanks(n,t){
  $('rewardTip').textContent=golden?`이 나무에 덕담이 ${goldTarget}개 모여 황금 쿠키를 받았어요!`:`쿠키가 ${pendingIds().length}개 모였어요. 나중에 열어도 돼요!`;
  $('unwrap').textContent=golden?'황금 쿠키 열기':'선물 쿠키 열기';
  $('unwrap').onclick=()=>openReward(n.id);
- $('encourage').textContent=canCheer()?'다른 소원 응원하기':'소원 목록 보기';
+ updateThanksActions();
  show('thanks')
 }
 async function cheer(t){
@@ -934,7 +947,7 @@ async function cheer(t){
 $('pre').onclick=e=>{const b=e.target.closest('button');if(b)cheer(b.textContent)};$('own').addEventListener('submit',e=>{e.preventDefault();cheer(tidy('msg'))});
 $('gift').onclick=()=>openReward(sel);
 $('pending').onclick=nextCookie;
-$('more').onclick=$('encourage').onclick=visitWishes;
+$('more').onclick=visitWishes;
 // 첫 선물을 열어도 지급 기록은 남겨, 다시 접속할 때 중복으로 주지 않습니다.
 if(!demo&&!me.welcomeGranted){
  me.welcomeGranted=true;
@@ -1008,7 +1021,12 @@ function visitWishes(){
  title.focus({preventScroll:true});
  go(title.closest('.hd'),'start')
 }
-document.querySelectorAll('.fresh').forEach(b=>b.onclick=()=>{if(bloomed){bloom();return}cat=checked('cat');prop(cat);mood();say('뭐가 바뀌면 좋겠양?');show('fm');$('line').focus({preventScroll:true})});
+function showWishForm(){
+ if(bloomed){bloom();return}
+ cat=checked('cat');prop(cat);mood();say('뭐가 바뀌면 좋겠양?');
+ show('fm');$('line').focus({preventScroll:true})
+}
+document.querySelectorAll('.fresh').forEach(b=>b.onclick=showWishForm);
 
 /* 소원 카드: 내 소원을 SNS에 올릴 수 있는 정사각형 이미지로 (공식 캐릭터는 넣지 않습니다) */
 const pic=(svg,w,h)=>new Promise((ok,no)=>{const i=new Image;i.onload=()=>ok(i);i.onerror=no;i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="${svg[0]}">${svg[1]}</svg>`)});
