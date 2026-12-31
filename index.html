@@ -200,6 +200,11 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 #luck .row,.rewardActions{display:grid;gap:9px;width:100%}
 #luck .row button,.rewardActions button{padding-inline:8px;font-size:16px}
 #thanks{gap:14px}
+#thanksHome{
+ position:absolute;top:14px;right:14px;display:grid;place-items:center;
+ width:44px;min-height:44px;padding:0;border-radius:50%;background:var(--field);color:var(--rim)
+}
+#thanksHome:hover{background:#ffe1df}
 #thanks h2{font-size:clamp(28px,3vw,34px)}
 #thanks .letter{width:104px;display:block}
 #thanks .sent{width:100%;background:#fff0ea;border-radius:18px;padding:15px 18px;text-wrap:pretty}
@@ -208,9 +213,7 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 #thanks.golden .sent{background:#fff1c3}
 #thanks.golden .sent small{color:#865017}
 #thanks.golden #unwrap{background:#ffd569;color:#563516}
-#thanks .rewardActions{margin-top:4px;grid-template-columns:1.2fr 1fr}
-#thanks #unwrap{grid-column:1/-1}
-#thanks .rewardActions .sub{font-size:clamp(14px,4.3vw,16px)}
+#thanks .rewardActions{margin-top:4px}
 #thanks #rewardTip{font-size:15px;color:var(--mid);text-wrap:balance}
 #ck.golden svg{filter:sepia(.38) saturate(1.9) hue-rotate(12deg)}
 #demoLinks{font-size:14px;gap:10px;justify-content:center;background:var(--card);padding:6px 10px;text-align:center}
@@ -226,6 +229,13 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 <g class="l"><use href="#body" clip-path="url(#hl)"/></g><g class="r"><use href="#body" clip-path="url(#hr)"/></g>
 <g id="cr"><path class="c1" d="M158 14L144 40L162 62M144 40L122 48"/><path class="c2" d="M162 62L140 90L156 116L149 134M140 90L112 84M156 116L182 108"/></g></svg></button><h2 id="ckt" style="font-size:26px">톡, 톡, 톡! 세 번 두드리세요</h2><div class="pips" aria-hidden="true"><i></i><i></i><i></i></div></div>
 <div id="thanks" class="big" tabindex="-1" hidden>
+ <button type="button" id="thanksHome" class="fresh" aria-label="홈으로 돌아가기" title="홈으로 돌아가기">
+  <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
+   <path fill="#fffaf0" d="M4 10 12 3l8 7v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/>
+   <path fill="#ffacb4" d="M2 10 12 2l10 8-2 2-8-6.4L4 12Z"/>
+   <path fill="#ffd39c" d="M9.5 21v-5a2.5 2.5 0 0 1 5 0v5Z"/>
+  </svg>
+ </button>
  <svg class="letter" viewBox="0 0 112 88" aria-hidden="true" stroke="#6e423e" stroke-width="3" stroke-linejoin="round">
   <path fill="#ffc0b4" d="M15 38 51 12Q56 8 61 12L97 38V76H15Z"/>
   <rect x="25" y="23" width="62" height="48" rx="6" fill="#fff9e9"/>
@@ -240,7 +250,6 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
  <div class="rewardActions">
   <button type="button" id="unwrap"></button>
   <button type="button" id="encourage" class="sub">다른 소원 응원하기</button>
-  <button type="button" class="sub fresh">내 소원 달기</button>
  </div>
 </div>
 <div id="luck" tabindex="-1" hidden><div id="slip"><h3 id="fk"></h3><p id="ft" class="jua"></p><p id="fi"></p></div>
