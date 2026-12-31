@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="44" viewBox="0 0 140 44">
+  <title>소원 걸러 가기</title>
+  <rect x="1" y="1" width="138" height="42" rx="14" fill="#aa495a"/>
+  <g transform="translate(23 22) scale(.55)" fill="#ffe1e5">
+    <ellipse cy="-9" rx="7" ry="9"/>
+    <ellipse cy="-9" rx="7" ry="9" transform="rotate(72)"/>
+    <ellipse cy="-9" rx="7" ry="9" transform="rotate(144)"/>
+    <ellipse cy="-9" rx="7" ry="9" transform="rotate(216)"/>
+    <ellipse cy="-9" rx="7" ry="9" transform="rotate(288)"/>
+    <circle r="5" fill="#ffca56"/>
+  </g>
+  <text x="83" y="27" text-anchor="middle" fill="white" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="14" font-weight="700">소원 걸러 가기</text>
+</svg>

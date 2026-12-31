@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="44" viewBox="0 0 158 44">
+  <title>소개 영상 보러 가기</title>
+  <rect x="1.75" y="1.75" width="154.5" height="40.5" rx="13.25" fill="#fff7eb" stroke="#edb78c" stroke-width="1.5"/>
+  <circle cx="22" cy="22" r="9.5" fill="#aa495a"/>
+  <path d="M20 17.8 26.5 22 20 26.2Z" fill="white" stroke="white" stroke-linejoin="round"/>
+  <text x="92" y="27" text-anchor="middle" fill="#573632" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="14" font-weight="700">소개 영상 보러 가기</text>
+</svg>
