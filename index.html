@@ -208,7 +208,9 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
 #thanks.golden .sent{background:#fff1c3}
 #thanks.golden .sent small{color:#865017}
 #thanks.golden #unwrap{background:#ffd569;color:#563516}
-#thanks .rewardActions{margin-top:4px}
+#thanks .rewardActions{margin-top:4px;grid-template-columns:1.2fr 1fr}
+#thanks #unwrap{grid-column:1/-1}
+#thanks .rewardActions .sub{font-size:clamp(14px,4.3vw,16px)}
 #thanks #rewardTip{font-size:15px;color:var(--mid);text-wrap:balance}
 #ck.golden svg{filter:sepia(.38) saturate(1.9) hue-rotate(12deg)}
 #demoLinks{font-size:14px;gap:10px;justify-content:center;background:var(--card);padding:6px 10px;text-align:center}
@@ -235,7 +237,11 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;text-align:start;widt
  <h2>덕담을 달았어요!</h2>
  <div class="sent"><small id="sentTo"></small><p id="sentText" class="jua"></p></div>
  <p id="rewardTip"></p>
- <div class="rewardActions"><button type="button" id="unwrap"></button><button type="button" id="encourage" class="sub">다른 소원 응원하기</button></div>
+ <div class="rewardActions">
+  <button type="button" id="unwrap"></button>
+  <button type="button" id="encourage" class="sub">다른 소원 응원하기</button>
+  <button type="button" class="sub fresh">내 소원 달기</button>
+ </div>
 </div>
 <div id="luck" tabindex="-1" hidden><div id="slip"><h3 id="fk"></h3><p id="ft" class="jua"></p><p id="fi"></p></div>
 <p class="s" style="text-align:center"><span id="dex"></span></p>
@@ -879,6 +885,8 @@ function nextCookie(){
  else $('line').focus()
 }
 function showThanks(n,t){
+ // 열 번째 소원의 쿠키를 건너뛰고 덕담을 달았다면 이전 나무의 완성 화면은 넘깁니다.
+ bloomed=false;
  const golden=me.pending[n.id].golden;
  $('thanks').classList.toggle('golden',golden);
  $('sentTo').textContent=(n.w==='풀리양'?'풀리양':n.w+'님')+'의 소원에 남긴 덕담';
